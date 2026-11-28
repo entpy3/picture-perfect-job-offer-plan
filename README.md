@@ -41,13 +41,6 @@ This list is the part time design job we are hiring for.
 | Reddit r/melbourne_fl | 📝 Planned | [Open](https://www.reddit.com/r/melbourne_fl/) |
 | CareerSource fair | 📝 Planned | [Open](https://careersourcebfv.com/business/business-services-overview/) |
 | EDC Career Launchpad | 📝 Planned | [Open](https://spacecoastsalutes.com/career-launchpad/) |
-| Handshake | ❌ Skipped: needs a work email | [Open](https://app.joinhandshake.com/) |
-| Monster | ❌ Skipped: $299/mo | - |
-| ASID | ❌ Skipped: $199 per job | - |
-| Craigslist | ❌ Skipped: paid | - |
-| Facebook Brevard and Surrounding Counties | ❌ Skipped: join pending | [Open](https://www.facebook.com/groups/163736147040880/) |
-| oviedobusiness | ❌ Skipped: no Pages | - |
-| Reddit r/Brevard | ❌ Skipped: that sub is Brevard, North Carolina | - |
 
 ---
 
@@ -68,6 +61,7 @@ This list is for tradespeople who want to work with us.
 | Reddit r/brevardfl | ✅ Live | [Open](https://www.reddit.com/r/brevardfl/comments/1y7pbdb/cocoa_kitchen_and_bath_shop_looking_for/) |
 | Google Business | ⏳ Pending | [Open](https://www.google.com/maps/search/?api=1&query=633+S+Cocoa+Blvd,+Merritt+Island,+FL) |
 | Patch Cocoa Beach classifieds | ⏳ Pending: Patch reviewing (free, Gigs & Services) | [Open](https://patch.com/florida/cocoa-beach-fl/classifieds) |
+| Snagajob | ⏳ Pending: card on file in progress | - |
 | More Facebook groups | 📝 Planned | [Open](subcontractors/facebook-groups.md#to-join) |
 | Indeed 1099 | 📝 Planned | [Open](https://www.indeed.com/hire/post-job) |
 | Jooble | 📝 Planned | [Open](https://my.jooble.org/post-a-job) |
@@ -76,8 +70,3 @@ This list is for tradespeople who want to work with us.
 | CareerSource fair | 📝 Planned | [Open](https://careersourcebfv.com/business/business-services-overview/) |
 | EDC Career Launchpad | 📝 Planned | [Open](https://spacecoastsalutes.com/career-launchpad/) |
 | Supply desks | 📝 Planned | [Open](https://www.flooranddecor.com/store/melbourne/FL/32904/390) |
-| Nextdoor | ❌ Skipped: needs a new account with home address | - |
-| Snagajob | ❌ Skipped: needs a card on file | - |
-| Reddit r/melbourne_fl | ❌ Skipped: sub bans ads | - |
-| Reddit r/Brevard | ❌ Skipped: that sub is Brevard, North Carolina | - |
-| Marketplace Jobs | ❌ Not offered | - |
