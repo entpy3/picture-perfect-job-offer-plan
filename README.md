@@ -37,7 +37,7 @@ This list is the part time design job we are hiring for.
 | --- | --- | --- | --- |
 | PostJobFree | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) | Done | [Open](https://www.postjobfree.com/job/ej0mc3/part-time-kitchen-bath-merritt-island-fl) |
 | Alignable Cocoa | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) | Done | [Open](https://www.alignable.com/groups/cocoa-fl/18487714-1795879064) |
-| LinkedIn page / feed post (John's profile) | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) | Done | [Open](https://www.linkedin.com/feed/update/urn:li:activity:7532476906554822657/) |
+| LinkedIn page / feed post (John's profile) | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) | Done | [Open](https://www.linkedin.com/posts/john-canada-596a1b281_now-hiring-part-time-design-assistant-20-share-7532476905111855104-zcgi/) |
 | Snagajob | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) | Done | [Open](https://www.snagajob.com/jobs/1318900578) |
 | Indeed | 🟡 ![In review](https://img.shields.io/badge/-In%20review-yellow) Indeed reviewing | usually 24 to 48 hours | Link once live |
 | LinkedIn job | 🟡 ![In review](https://img.shields.io/badge/-In%20review-yellow) | up to 24 hours | Link once live |
@@ -87,7 +87,7 @@ This list is for tradespeople who want to work with us.
 | --- | --- | --- | --- |
 | Alignable post | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) | Done | [Open](https://www.alignable.com/groups/cocoa-fl/18487714-1795880931) |
 | Reddit r/brevardfl | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) | Done | [Open](https://www.reddit.com/r/brevardfl/comments/1y7pbdb/cocoa_kitchen_and_bath_shop_looking_for/) |
-| LinkedIn post (John's profile) | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) | Done | [Open](https://www.linkedin.com/feed/update/urn:li:activity:7532475708326055936/) |
+| LinkedIn post (John's profile) | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) | Done | [Open](https://www.linkedin.com/posts/john-canada-596a1b281_brevard-spacecoast-subcontractors-share-7532475707633893377-wTPJ/) |
 | Snagajob | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) | Done | [Open](https://www.snagajob.com/jobs/1318906405) |
 | Indeed (contract, free) | 🟡 ![In review](https://img.shields.io/badge/-In%20review-yellow) Indeed reviewing | usually 24 to 48 hours | Link once live |
 | Google Business | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Google review | usually 1 to 3 days | Link once live |

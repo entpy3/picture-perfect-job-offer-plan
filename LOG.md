@@ -11,7 +11,7 @@ A dated timeline of what has already been done. Newest entries are at the top. A
 - The Design Assistant Google Business post is pending Google review, with no public post URL yet. An earlier note that it was already live was corrected.
 - The subcontractor post in r/brevardfl is live.
 - The Design Assistant post in r/brevardfl was removed by Reddit's filters, so it is not listed as live. The link was checked Nov 28, 2026.
-- The subcontractor LinkedIn post from John's profile is live: [post](https://www.linkedin.com/feed/update/urn:li:activity:7532475708326055936/).
+- The subcontractor LinkedIn post from John's profile is live: [post](https://www.linkedin.com/posts/john-canada-596a1b281_brevard-spacecoast-subcontractors-share-7532475707633893377-wTPJ/).
 
 - The public repo was renamed to [entpy3/picture-perfect-job-offer-plan](https://github.com/entpy3/picture-perfect-job-offer-plan) (Picture Perfect Job Offer Plan). The README was cut down to a short intro and a three-column status chart that fits on the page with no sideways scrolling.
 - The Alignable subcontractor post is live: [Cocoa group post](https://www.alignable.com/groups/cocoa-fl/18487714-1795880931).
