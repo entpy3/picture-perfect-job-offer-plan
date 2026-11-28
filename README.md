@@ -47,6 +47,8 @@ This list is the part time design job we are hiring for.
 | School boards | 📝 Planned | Link once live |
 | Jooble | 📝 Planned | Link once live |
 | Florida Tech (Career Forge) | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Posted, Florida Tech approving | Link once approved |
+| Indian River State College (College Central) | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Account approval (up to 2 business days) | Link once live |
+| Keiser University (College Central) | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Account approval (up to 2 business days) | Link once live |
 | EDC Career Launchpad | ⚪ Setting up: free via EDC, access request drafted | No link yet |
 
 <details>
