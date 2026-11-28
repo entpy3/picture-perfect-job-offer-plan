@@ -19,20 +19,25 @@ The business is a veteran-owned and woman-owned small business in Cocoa / Merrit
 
 ## Status (November 28, 2026)
 
-| Place | Badge |
+Live rows are first, then In review and Pending. Colors match the public README: green for Live, yellow for In review and Pending, grey for Setting up.
+
+| Place | Status |
 | --- | --- |
-| PostJobFree | ✅ Live |
-| Snagajob | ✅ Posted |
-| Indeed | 🔍 Flagged / under review after an edit |
-| Behance | 🔍 Two posts under review (neither public) |
-| Facebook groups | ✅ 7 live, ⏳ 5 waiting on admins, 2 not posted |
-| Valencia College | ⏳ Waiting on employer-account approval |
-| CareerSource Brevard | ⏳ Draft email ready; John still needs to send it |
-| Alignable | ⏳ Profile is up; job post waiting on John’s OK |
-| Google Business Profile | 📝 Planned; not confirmed posted |
-| Handshake | ⏸️ Skipped for now (needs a work email) |
-| School emails, Instagram, Reddit, Nextdoor, NKBA | 📝 Suggested or planned; not confirmed posted |
-| Craigslist | 🚫 Not posted (it would cost money) |
+| PostJobFree | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) |
+| Snagajob | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) [listing](https://www.snagajob.com/jobs/1318900578) |
+| Alignable Cocoa | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) |
+| LinkedIn feed post | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) |
+| Facebook groups | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) 7 live, 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) 5 waiting on admins |
+| Indeed | 🟡 ![In review](https://img.shields.io/badge/-In%20review-yellow) |
+| LinkedIn job | 🟡 ![In review](https://img.shields.io/badge/-In%20review-yellow) |
+| Behance | 🟡 ![In review](https://img.shields.io/badge/-In%20review-yellow) |
+| Google Business Profile | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Google review |
+| Valencia College | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Account approval |
+| CareerSource Brevard | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Job order sent 11/28 |
+| Jooble | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) site down, retrying |
+| Florida Tech, IRSC, Keiser, EDC Career Launchpad | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) |
+| Handshake | ⚪ ![Setting up](https://img.shields.io/badge/-Setting%20up-lightgrey) |
+| Instagram, Craigslist | Not in use (Instagram is off the list; Craigslist is paid) |
 
 ## What’s in this folder
 

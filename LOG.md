@@ -6,6 +6,7 @@ A dated timeline of what has already been done. Newest entries are at the top. A
 
 ## Saturday, November 28, 2026
 
+- Nov 28, 2026 afternoon: Public README status colors now use a green Live badge on every live row, yellow for In review and Pending, and grey for Setting up. Live rows are sorted to the top of each table. The Reddit Design Assistant post stays off the README (removed by Reddit). Both Indeed jobs stay In review with no public link. Snagajob, PostJobFree, the Reddit contractor post, and the LinkedIn feed posts stay Live.
 - Rewrote the public README so Carlos only sees two lists (Design Assistant Hire and Subcontractors Wanted), with apply links at the top, exact post URLs where we have them, and "Link once live" everywhere else. Facebook groups are listed one row per group. Sites we cannot post on were taken out of the README.
 - The Design Assistant Google Business post is pending Google review, with no public post URL yet. An earlier note that it was already live was corrected.
 - The subcontractor post in r/brevardfl is live.
