@@ -34,6 +34,7 @@ This list is the part time design job we are hiring for.
 | Indeed | ✅ Live (flagged after edit, watching) | [Open](https://www.indeed.com/viewjob?jk=18857a44ab3b) |
 | PostJobFree | ✅ Live | [Open](https://www.postjobfree.com/job/ej0mc3/part-time-kitchen-bath-merritt-island-fl) |
 | Alignable Cocoa | ✅ Live | [Open](https://www.alignable.com/groups/cocoa-fl/18487714-1795879064) |
+| Reddit r/brevardfl | ✅ Live | [Open](https://www.reddit.com/r/brevardfl/comments/1y7pmev/part_time_design_assistant_kitchen_bath_and/) |
 | LinkedIn job | ⏳ In review (up to 24h) | Link once live |
 | Google hiring post | ⏳ Pending Google review | Link once live |
 | Behance | ⏳ Under review | Link once live |
@@ -44,7 +45,6 @@ This list is the part time design job we are hiring for.
 | School boards | 📝 Planned | Link once live |
 | Instagram | 📝 Planned | Link once live |
 | Jooble | 📝 Planned | Link once live |
-| Reddit r/brevardfl | 📝 Planned | Link once live |
 | CareerSource fair | 📝 Planned | Link once live |
 | EDC Career Launchpad | 📝 Planned | Link once live |
 

@@ -9,6 +9,7 @@ A dated timeline of what has already been done. Newest entries are at the top. A
 - Rewrote the public README so Carlos only sees two lists (Design Assistant Hire and Subcontractors Wanted), with apply links at the top, exact post URLs where we have them, and "Link once live" everywhere else. Facebook groups are listed one row per group. Sites we cannot post on were taken out of the README.
 - The Design Assistant Google Business post is pending Google review, with no public post URL yet. An earlier note that it was already live was corrected.
 - The subcontractor post in r/brevardfl is live.
+- The Design Assistant post in r/brevardfl is live: [post](https://www.reddit.com/r/brevardfl/comments/1y7pmev/part_time_design_assistant_kitchen_bath_and/).
 - The subcontractor LinkedIn post from John's profile is live: [post](https://www.linkedin.com/feed/update/urn:li:activity:7532475708326055936/).
 
 - The public repo was renamed to [entpy3/picture-perfect-job-offer-plan](https://github.com/entpy3/picture-perfect-job-offer-plan) (Picture Perfect Job Offer Plan). The README was cut down to a short intro and a three-column status chart that fits on the page with no sideways scrolling.

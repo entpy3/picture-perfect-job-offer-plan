@@ -21,7 +21,8 @@ Open tasks as of November 28, 2026 (America/New_York). Checked items are already
 - [ ] Save Facebook post links for the Design Assistant groups
 - [ ] Post on Full Sail, Florida Tech, IRSC, Daytona State, and Keiser boards
 - [ ] Handshake for EFSC, UCF, and Seminole stays on hold until there is a work email to use
-- [ ] Post on Instagram, Jooble, Reddit r/brevardfl, CareerSource job fairs, and Space Coast EDC Career Launchpad
+- [x] Design Assistant post in r/brevardfl is live
+- [ ] Post on Instagram, Jooble, CareerSource job fairs, and Space Coast EDC Career Launchpad
 
 ## Subcontractor recruiting
 
