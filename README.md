@@ -15,7 +15,7 @@ Updated Nov 28, 2026.
 | Master job post | ✅ Ready | [Open](design-assistant/job-post.md) |
 | Indeed | ✅ Live | [Open](https://www.indeed.com/viewjob?jk=18857a44ab3b) |
 | PostJobFree | ✅ Live | [Open](https://www.postjobfree.com/job/ej0mc3/part-time-kitchen-bath-merritt-island-fl) |
-| Snagajob | ✅ Live | - |
+| Snagajob | ⏳ Pending: Snagajob needs a card on file before it goes live | - |
 | Google hiring post | ✅ Live | [Open](https://www.google.com/maps/search/?api=1&query=633+S+Cocoa+Blvd,+Merritt+Island,+FL) |
 | Facebook groups | ✅ 7 live | [Open](design-assistant/job-boards.md) |
 | Behance | ⏳ Pending | - |
@@ -48,8 +48,8 @@ Updated Nov 28, 2026.
 | Postiz | ⏳ No channels | - |
 | More Facebook groups | 📝 Planned | [Open](subcontractors/facebook-groups.md#to-join) |
 | Indeed 1099 | 📝 Planned | [Open](https://www.indeed.com/hire/post-job) |
-| Nextdoor | 📝 Planned | [Open](https://business.nextdoor.com/en-us/getting-started/business-page) |
-| Snagajob | 📝 Planned | [Open](https://www.snagajob.com/employer) |
+| Nextdoor | ❌ Skipped: needs a new account with home address | - |
+| Snagajob | ❌ Skipped: needs a card on file | - |
 | Jooble | 📝 Planned | [Open](https://my.jooble.org/post-a-job) |
 | LinkedIn page | 📝 Planned | [Open](https://www.linkedin.com/) |
 | Instagram | 📝 Planned | [Open](https://www.instagram.com/) |
