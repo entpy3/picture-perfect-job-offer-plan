@@ -42,7 +42,7 @@ This list is the part time design job we are hiring for.
 | LinkedIn job | 🟡 ![In review](https://img.shields.io/badge/-In%20review-yellow) | up to 24 hours | Link once live |
 | Google hiring post | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Google review | usually 1 to 3 days | Link once live |
 | Behance | 🟡 ![Under review](https://img.shields.io/badge/-Under%20review-yellow) | usually 1 to 3 days | Link once live |
-| Snagajob | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) needs a card on file | usually 1 to 3 days | Link once live |
+| Snagajob | ✅ Live | Done | [Open](https://www.snagajob.com/jobs/1318900578) |
 | Valencia College | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Waiting on account approval | up to 2 business days | Link once live |
 | CareerSource Brevard | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Job order sent 11/28; CareerSource posting it on Employ Florida | usually 1 to 3 days | Link once live |
 | Jooble | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) site down, retrying | when the site is back | Link once live |
@@ -90,7 +90,7 @@ This list is for tradespeople who want to work with us.
 | LinkedIn post (John's profile) | ✅ Live | Done | [Open](https://www.linkedin.com/feed/update/urn:li:activity:7532475708326055936/) |
 | Google Business | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Google review | usually 1 to 3 days | Link once live |
 | Patch Cocoa Beach classifieds | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Patch reviewing (free, Gigs & Services) | usually 1 to 3 days | Link once live |
-| Snagajob | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) card on file in progress | usually 1 to 3 days | Link once live |
+| Snagajob | ✅ Live | Done | [Open](https://www.snagajob.com/jobs/1318906405) |
 | Indeed (contract, free) | 🟡 ![In review](https://img.shields.io/badge/-In%20review-yellow) Indeed reviewing | usually 24 to 48 hours | [Open](https://www.indeed.com/viewjob?jk=746ca213c7ad) |
 | Jooble | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) site down, retrying | when the site is back | Link once live |
 | EDC Career Launchpad | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) access request with Space Coast EDC | usually 1 to 3 days | No link yet |
