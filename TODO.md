@@ -11,7 +11,7 @@ Open tasks as of November 28, 2026 (America/New_York). Checked items are already
 ## Design Assistant hire
 
 - [ ] Wait for Google to review the Design Assistant "NOW HIRING" post
-- [ ] Watch Indeed job [18857a44ab3b](https://www.indeed.com/viewjob?jk=18857a44ab3b) until the flagged review is finished
+- [ ] Watch Indeed job 18857a44ab3b (add the README link once https://www.indeed.com/viewjob?jk=18857a44ab3b stops returning Not Found) until the flagged review is finished
 - [ ] When Behance job 373535 is approved, take the old post down, and save the new URL
 - [ ] After Valencia approves the employer account, update that post to the final wording, phone, and email
 - [ ] Send the CareerSource Brevard draft that is already in the en.tpy3@gmail.com Drafts folder (do not send any older draft)

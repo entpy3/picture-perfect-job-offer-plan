@@ -19,6 +19,8 @@ Updated Nov 28, 2026.
 
 **Legend:** ✅ Live (green) &nbsp;·&nbsp; 🟡 ![In review](https://img.shields.io/badge/-In%20review-yellow) / ![Pending](https://img.shields.io/badge/-Pending-yellow) (yellow)
 
+*Facebook, Alignable and LinkedIn post links open when you are signed in to that site.*
+
 ---
 
 <div align="center">
@@ -33,7 +35,7 @@ This list is the part time design job we are hiring for.
 
 | Site | Status | Expected wait | Link |
 | --- | --- | --- | --- |
-| Indeed | ✅ Live (flagged after edit, watching) | Done | [Open](https://www.indeed.com/viewjob?jk=18857a44ab3b) |
+| Indeed | 🟡 ![In review](https://img.shields.io/badge/-In%20review-yellow) Indeed reviewing | usually 24 to 48 hours | Link once live |
 | PostJobFree | ✅ Live | Done | [Open](https://www.postjobfree.com/job/ej0mc3/part-time-kitchen-bath-merritt-island-fl) |
 | Alignable Cocoa | ✅ Live | Done | [Open](https://www.alignable.com/groups/cocoa-fl/18487714-1795879064) |
 | LinkedIn page / feed post (John's profile) | ✅ Live | Done | [Open](https://www.linkedin.com/feed/update/urn:li:activity:7532476906554822657/) |

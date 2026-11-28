@@ -9,7 +9,7 @@ A dated timeline of what has already been done. Newest entries are at the top. A
 - Rewrote the public README so Carlos only sees two lists (Design Assistant Hire and Subcontractors Wanted), with apply links at the top, exact post URLs where we have them, and "Link once live" everywhere else. Facebook groups are listed one row per group. Sites we cannot post on were taken out of the README.
 - The Design Assistant Google Business post is pending Google review, with no public post URL yet. An earlier note that it was already live was corrected.
 - The subcontractor post in r/brevardfl is live.
-- The Design Assistant post in r/brevardfl is live: [post](https://www.reddit.com/r/brevardfl/comments/1y7pmev/part_time_design_assistant_kitchen_bath_and/).
+- The Design Assistant post in r/brevardfl was removed by Reddit's filters, so it is not listed as live. The link was checked Nov 28, 2026.
 - The subcontractor LinkedIn post from John's profile is live: [post](https://www.linkedin.com/feed/update/urn:li:activity:7532475708326055936/).
 
 - The public repo was renamed to [entpy3/picture-perfect-job-offer-plan](https://github.com/entpy3/picture-perfect-job-offer-plan) (Picture Perfect Job Offer Plan). The README was cut down to a short intro and a three-column status chart that fits on the page with no sideways scrolling.
@@ -25,7 +25,7 @@ A dated timeline of what has already been done. Newest entries are at the top. A
 - The Claude subcontractor tracker is shared with the data built in: [dashboard](https://claude.ai/artifact/68JBaxTx7WrJuURo3LkbJn). Counts are 48 on the list, 44 need a call, 2 said no, 0 hired.
 - A live backup dashboard was put up on Cloudflare at [ppp-subcontractors.en-tpy3.workers.dev](https://ppp-subcontractors.en-tpy3.workers.dev).
 - The Design Assistant master post was rewritten to cover skills, a flexible schedule, and room to grow.
-- The Indeed Design Assistant post is live as job [18857a44ab3b](https://www.indeed.com/viewjob?jk=18857a44ab3b). It is still flagged after an edit and is being watched.
+- The Indeed Design Assistant post (job 18857a44ab3b) is In review. Its public page returned Not Found on Nov 28, 2026, so the README shows no link until it is public.
 - A new Behance post (job 373535) is under review.
 - An Alignable Cocoa group page is at [this link](https://www.alignable.com/groups/cocoa-fl/18487714-1795879064).
 - A Google Business "NOW HIRING" post for the Design Assistant later went live on the 633 S Cocoa Blvd listing. A separate subcontractor post on that listing was submitted and is pending Google review.
