@@ -54,22 +54,20 @@ This list is the part time design job we are hiring for.
 <p align="center"><img src="https://img.shields.io/badge/%F0%9F%91%87%20CLICK%20BELOW%20TO%20SEE%2012%20FACEBOOK%20POSTS%20%F0%9F%91%87-brightgreen?style=for-the-badge&labelColor=brightgreen" height="48" alt="Click below to see Facebook posts"></p>
 
 <details>
-<summary><b>👉 CLICK HERE: Facebook groups (12), posted as the Picture Perfect Projects Page</b></summary>
+<summary><b>👉 CLICK HERE: Facebook groups (10), posted as the Picture Perfect Projects Page</b></summary>
 
 | Site | Status | Expected wait | Link |
 | --- | --- | --- | --- |
-| Jobs in Brevard County | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) | Done | [Open](https://www.facebook.com/groups/2754281784868378/) |
-| UCF Jobs & Internships | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) | Done | [Open](https://www.facebook.com/groups/912120222174420/) |
-| Space Coast Job Classifieds | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) | Done | [Open](https://www.facebook.com/groups/1689647378007085/) |
-| Brevard County Job Network | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) | Done | [Open](https://www.facebook.com/groups/204303687657014/) |
-| Full Sail Jobs | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) | Done | [Open](https://www.facebook.com/groups/105630869817054/) |
-| Palm Bay & Melbourne Business Network | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) | Done | [Open](https://www.facebook.com/groups/1277108953505512/) |
-| Everything Brevard | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) | Done | [Open](https://www.facebook.com/groups/1362453554197442/) |
-| Brevard Job Search | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Waiting on admin | usually 1 to 3 days | [Open](https://www.facebook.com/groups/BrevardJobSearch/) |
-| Job offers in Palm Bay | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Waiting on admin | usually 1 to 3 days | [Open](https://www.facebook.com/groups/978379988992752/) |
-| Jobs Orlando | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Waiting on admin | usually 1 to 3 days | [Open](https://www.facebook.com/groups/jobsinorlando/) |
-| Promote Your Small Business Brevard | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Waiting on admin | usually 1 to 3 days | [Open](https://www.facebook.com/groups/771148177428590/) |
-| Jobs in Florida | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Waiting on admin | usually 1 to 3 days | Link once live |
+| Jobs in Brevard County | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) | Done | [Open](https://www.facebook.com/groups/2754281784868378/posts/4054148341548376/) |
+| Space Coast Job Classifieds | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) | Done | [Open](https://www.facebook.com/groups/1689647378007085/posts/4117226145249184/) |
+| Palm Bay & Melbourne Business Network | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) | Done | [Open](https://www.facebook.com/groups/1277108953505512/posts/1783535619529507/) |
+| Promote Your Small Business Brevard | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) | Done | [Open](https://www.facebook.com/groups/771148177428590/posts/1839761167233947/) |
+| UCF Jobs & Internships | 🟡 ![In review](https://img.shields.io/badge/-In%20review-yellow) | usually 1 to 3 days | Link once approved |
+| Brevard County Job Network | 🟡 ![In review](https://img.shields.io/badge/-In%20review-yellow) | usually 1 to 3 days | Link once approved |
+| Full Sail Jobs | 🟡 ![In review](https://img.shields.io/badge/-In%20review-yellow) | usually 1 to 3 days | Link once approved |
+| Brevard Job Search | 🟡 ![In review](https://img.shields.io/badge/-In%20review-yellow) | usually 1 to 3 days | Link once approved |
+| Job offers in Palm Bay | 🟡 ![In review](https://img.shields.io/badge/-In%20review-yellow) | usually 1 to 3 days | Link once approved |
+| Jobs Orlando | 🟡 ![In review](https://img.shields.io/badge/-In%20review-yellow) | usually 1 to 3 days | Link once approved |
 
 </details>
 

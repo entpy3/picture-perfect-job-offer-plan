@@ -27,7 +27,7 @@ Live rows are first, then In review and Pending. Colors match the public README:
 | Snagajob | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) [listing](https://www.snagajob.com/jobs/1318900578) |
 | Alignable Cocoa | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) |
 | LinkedIn feed post | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) |
-| Facebook groups | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) 7 live, 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) 5 waiting on admins |
+| Facebook groups | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) 4 live with post links, 🟡 ![In review](https://img.shields.io/badge/-In%20review-yellow) 6 |
 | Indeed | 🟡 ![In review](https://img.shields.io/badge/-In%20review-yellow) |
 | LinkedIn job | 🟡 ![In review](https://img.shields.io/badge/-In%20review-yellow) |
 | Behance | 🟡 ![In review](https://img.shields.io/badge/-In%20review-yellow) |
