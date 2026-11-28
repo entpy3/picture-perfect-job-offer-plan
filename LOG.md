@@ -6,6 +6,23 @@ A dated timeline of what has already been done. Newest entries are at the top. A
 
 ## Saturday, November 28, 2026
 
+- This GitHub repo went live and public at [entpy3/picture-perfect-projects-hire-bot](https://github.com/entpy3/picture-perfect-projects-hire-bot).
+- John asked to keep a short intro and put a full status chart first, and to drop the rest of the README. The README was rewritten that way.
+- The Claude subcontractor tracker is shared with the data built in: [dashboard](https://claude.ai/artifact/68JBaxTx7WrJuURo3LkbJn). Counts are 48 on the list, 44 need a call, 2 said no, 0 hired.
+- A live backup dashboard was put up on Cloudflare at [ppp-subcontractors.en-tpy3.workers.dev](https://ppp-subcontractors.en-tpy3.workers.dev).
+- The Design Assistant master post was rewritten to cover skills, a flexible schedule, and room to grow.
+- The Indeed Design Assistant post is live as job [18857a44ab3b](https://www.indeed.com/viewjob?jk=18857a44ab3b). It is still flagged after an edit and is being watched.
+- A new Behance post (job 373535) is under review.
+- An Alignable Cocoa group page is at [this link](https://www.alignable.com/groups/cocoa-fl/18487714-1795879064).
+- A Google Business "We're hiring" post is in progress on the en.tpy3 account.
+- A free LinkedIn job from John's personal account is planned.
+- School boards still planned: Full Sail, Florida Tech, IRSC, Daytona State, and Keiser. Handshake for EFSC, UCF, and Seminole still needs a work email.
+- Further Facebook posting of the subcontractor ad is paused (the October 5 post already went to 70 groups). Finding and joining more groups is queued.
+- New free places planned for the subcontractor ad: Indeed (1099), Nextdoor, Google Business, Alignable, Snagajob, Reddit r/brevardfl and r/Brevard, and Facebook Marketplace Jobs from John's personal profile.
+- HighLevel has a "PPP | Hiring Pipeline" that exists but is empty, and there is no hire page yet.
+- Postiz is connected, but no social channels are linked.
+- Claude Code and Codex are installed on the bot computer. Devin sign in is still pending.
+
 - Started this public GitHub project, **Picture Perfect Projects Hire Bot**, so the group lists, post wording, workflows, and history are easy for anyone to read.
 - Saved the Facebook group list (59 October 5 subcontractor post links, 1 older post, and 6 job-group links).
 - Rebuilt a shareable copy of the subcontractor dashboard for Carlos after the published Claude link showed up empty (Claude keeps the contacts in John’s account). The full contact list is still private and is not in this repo.
