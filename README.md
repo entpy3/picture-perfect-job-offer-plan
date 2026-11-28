@@ -51,8 +51,10 @@ This list is the part time design job we are hiring for.
 | Keiser University (College Central) | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Account approval | up to 2 business days | Link once live |
 | EDC Career Launchpad | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) access request with Space Coast EDC | usually 1 to 3 days | No link yet |
 
+<p align="center"><img src="https://img.shields.io/badge/%F0%9F%91%87%20CLICK%20BELOW%20TO%20SEE%2012%20FACEBOOK%20POSTS%20%F0%9F%91%87-brightgreen?style=for-the-badge&labelColor=brightgreen" height="48" alt="Click below to see Facebook posts"></p>
+
 <details>
-<summary>Facebook groups (12), posted as the Picture Perfect Projects Page</summary>
+<summary><b>👉 CLICK HERE: Facebook groups (12), posted as the Picture Perfect Projects Page</b></summary>
 
 | Site | Status | Expected wait | Link |
 | --- | --- | --- | --- |
@@ -95,8 +97,10 @@ This list is for tradespeople who want to work with us.
 | Jooble | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) site down, retrying | when the site is back | Link once live |
 | EDC Career Launchpad | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) access request with Space Coast EDC | usually 1 to 3 days | No link yet |
 
+<p align="center"><img src="https://img.shields.io/badge/%F0%9F%91%87%20CLICK%20BELOW%20TO%20SEE%2059%20FACEBOOK%20POSTS%20%F0%9F%91%87-brightgreen?style=for-the-badge&labelColor=brightgreen" height="48" alt="Click below to see Facebook posts"></p>
+
 <details>
-<summary>Facebook groups (59), post links from Oct 5, 2026 (plus one older post)</summary>
+<summary><b>👉 CLICK HERE: Facebook groups (59), post links from Oct 5, 2026 (plus one older post)</b></summary>
 
 | Site | Status | Expected wait | Link |
 | --- | --- | --- | --- |
