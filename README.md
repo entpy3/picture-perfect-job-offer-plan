@@ -4,6 +4,17 @@
 
 Picture Perfect Projects is a kitchen and bath company in Cocoa and Merritt Island, Florida. This page shows where we have posted two separate offers, and the status of each one.
 
+<div align="center">
+
+[![Apply for the design job](https://img.shields.io/badge/Apply_for_the_design_job-1A2744?style=for-the-badge)](https://pictureperfectprojects321.com/joinourteam)
+[![Apply as a subcontractor](https://img.shields.io/badge/Apply_as_a_subcontractor-6B5A3E?style=for-the-badge)](https://pictureperfectprojects321.com/contractors)
+
+**[Apply for the design job](https://pictureperfectprojects321.com/joinourteam)**
+&nbsp;&nbsp;·&nbsp;&nbsp;
+**[Apply as a subcontractor](https://pictureperfectprojects321.com/contractors)**
+
+</div>
+
 Updated Nov 28, 2026.
 
 ---
@@ -20,27 +31,42 @@ This list is the part time design job we are hiring for.
 
 | Site | Status | Link |
 | --- | --- | --- |
-| Master job post | ✅ Ready | [Open](design-assistant/job-post.md) |
 | Indeed | ✅ Live (flagged after edit, watching) | [Open](https://www.indeed.com/viewjob?jk=18857a44ab3b) |
 | PostJobFree | ✅ Live | [Open](https://www.postjobfree.com/job/ej0mc3/part-time-kitchen-bath-merritt-island-fl) |
 | Alignable Cocoa | ✅ Live | [Open](https://www.alignable.com/groups/cocoa-fl/18487714-1795879064) |
-| Facebook groups | ✅ Live in 7 | [Open](design-assistant/job-boards.md) |
-| LinkedIn job | ⏳ In review (up to 24h) | [Open](https://www.linkedin.com/hiring/plan/?jobId=4496031694) |
-| Google hiring post | ⏳ Pending Google review | [Open](https://www.google.com/maps/search/?api=1&query=633+S+Cocoa+Blvd,+Merritt+Island,+FL) |
-| Behance | ⏳ Under review | - |
-| Snagajob | ⏳ Pending: needs a card on file | - |
-| Facebook groups (admins) | ⏳ 5 waiting on admins | [Open](design-assistant/job-boards.md) |
-| Valencia College | ⏳ Waiting on account approval | [Open](https://valenciacollege.edu/students/internship/employers/post-a-job.php) |
-| CareerSource Brevard | ⏳ Waiting on John to send | [Open](https://careersourcebfv.com/business/hire/) |
-| LinkedIn page | 📝 Planned | [Open](https://www.linkedin.com/) |
-| School boards | 📝 Planned | [Open](design-assistant/job-boards.md) |
-| Nextdoor | 📝 Planned | [Open](https://business.nextdoor.com/en-us/getting-started/business-page) |
-| Instagram | 📝 Planned | [Open](https://www.instagram.com/) |
-| Jooble | 📝 Planned | [Open](https://my.jooble.org/post-a-job) |
-| Reddit r/brevardfl | 📝 Planned | [Open](https://www.reddit.com/r/brevardfl) |
-| Reddit r/melbourne_fl | 📝 Planned | [Open](https://www.reddit.com/r/melbourne_fl/) |
-| CareerSource fair | 📝 Planned | [Open](https://careersourcebfv.com/business/business-services-overview/) |
-| EDC Career Launchpad | 📝 Planned | [Open](https://spacecoastsalutes.com/career-launchpad/) |
+| LinkedIn job | ⏳ In review (up to 24h) | Link once live |
+| Google hiring post | ⏳ Pending Google review | Link once live |
+| Behance | ⏳ Under review | Link once live |
+| Snagajob | ⏳ Pending: needs a card on file | Link once live |
+| Valencia College | ⏳ Waiting on account approval | Link once live |
+| CareerSource Brevard | ⏳ Waiting on John to send | Link once live |
+| LinkedIn page | 📝 Planned | Link once live |
+| School boards | 📝 Planned | Link once live |
+| Instagram | 📝 Planned | Link once live |
+| Jooble | 📝 Planned | Link once live |
+| Reddit r/brevardfl | 📝 Planned | Link once live |
+| CareerSource fair | 📝 Planned | Link once live |
+| EDC Career Launchpad | 📝 Planned | Link once live |
+
+<details>
+<summary>Facebook groups (12), posted as the Picture Perfect Projects Page</summary>
+
+| Site | Status | Link |
+| --- | --- | --- |
+| Jobs in Brevard County | ✅ Live | [Open](https://www.facebook.com/groups/2754281784868378/) |
+| UCF Jobs & Internships | ✅ Live | [Open](https://www.facebook.com/groups/912120222174420/) |
+| Space Coast Job Classifieds | ✅ Live | [Open](https://www.facebook.com/groups/1689647378007085/) |
+| Brevard County Job Network | ✅ Live | [Open](https://www.facebook.com/groups/204303687657014/) |
+| Full Sail Jobs | ✅ Live | [Open](https://www.facebook.com/groups/105630869817054/) |
+| Palm Bay & Melbourne Business Network | ✅ Live | [Open](https://www.facebook.com/groups/1277108953505512/) |
+| Everything Brevard | ✅ Live | [Open](https://www.facebook.com/groups/1362453554197442/) |
+| Brevard Job Search | ⏳ Waiting on admin | [Open](https://www.facebook.com/groups/BrevardJobSearch/) |
+| Job offers in Palm Bay | ⏳ Waiting on admin | [Open](https://www.facebook.com/groups/978379988992752/) |
+| Jobs Orlando | ⏳ Waiting on admin | [Open](https://www.facebook.com/groups/jobsinorlando/) |
+| Promote Your Small Business Brevard | ⏳ Waiting on admin | [Open](https://www.facebook.com/groups/771148177428590/) |
+| Jobs in Florida | ⏳ Waiting on admin | Link once live |
+
+</details>
 
 ---
 
@@ -57,16 +83,83 @@ This list is for tradespeople who want to work with us.
 | Site | Status | Link |
 | --- | --- | --- |
 | Alignable post | ✅ Live | [Open](https://www.alignable.com/groups/cocoa-fl/18487714-1795880931) |
-| Facebook groups | ✅ Posted | [Open](subcontractors/facebook-groups.md) |
 | Reddit r/brevardfl | ✅ Live | [Open](https://www.reddit.com/r/brevardfl/comments/1y7pbdb/cocoa_kitchen_and_bath_shop_looking_for/) |
-| Google Business | ⏳ Pending | [Open](https://www.google.com/maps/search/?api=1&query=633+S+Cocoa+Blvd,+Merritt+Island,+FL) |
-| Patch Cocoa Beach classifieds | ⏳ Pending: Patch reviewing (free, Gigs & Services) | [Open](https://patch.com/florida/cocoa-beach-fl/classifieds) |
-| Snagajob | ⏳ Pending: card on file in progress | - |
-| More Facebook groups | 📝 Planned | [Open](subcontractors/facebook-groups.md#to-join) |
-| Indeed 1099 | 📝 Planned | [Open](https://www.indeed.com/hire/post-job) |
-| Jooble | 📝 Planned | [Open](https://my.jooble.org/post-a-job) |
-| LinkedIn page | 📝 Planned | [Open](https://www.linkedin.com/) |
-| Instagram | 📝 Planned | [Open](https://www.instagram.com/) |
-| CareerSource fair | 📝 Planned | [Open](https://careersourcebfv.com/business/business-services-overview/) |
-| EDC Career Launchpad | 📝 Planned | [Open](https://spacecoastsalutes.com/career-launchpad/) |
-| Supply desks | 📝 Planned | [Open](https://www.flooranddecor.com/store/melbourne/FL/32904/390) |
+| LinkedIn post (John's profile) | ✅ Live | [Open](https://www.linkedin.com/feed/update/urn:li:activity:7532475708326055936/) |
+| Google Business | ⏳ Pending Google review | Link once live |
+| Patch Cocoa Beach classifieds | ⏳ Pending: Patch reviewing (free, Gigs & Services) | Link once live |
+| Snagajob | ⏳ Pending: card on file in progress | Link once live |
+| More Facebook groups | 📝 Planned | Link once live |
+| Indeed 1099 | 📝 Planned | Link once live |
+| Jooble | 📝 Planned | Link once live |
+| LinkedIn page | 📝 Planned | Link once live |
+| Instagram | 📝 Planned | Link once live |
+| CareerSource fair | 📝 Planned | Link once live |
+| EDC Career Launchpad | 📝 Planned | Link once live |
+| Supply desks | 📝 Planned | Link once live |
+
+<details>
+<summary>Facebook groups (59), post links from Oct 5, 2026 (plus one older post)</summary>
+
+| Site | Status | Link |
+| --- | --- | --- |
+| Word Of Mouth Melbourne FL & Surrounding Areas | ✅ Posted | [Open](https://www.facebook.com/groups/867079403880589/permalink/2131633767425140/) |
+| Port St John's Advertising | ✅ Posted | [Open](https://www.facebook.com/groups/819686321927311/permalink/2221630018399594/) |
+| Architecture and Construction Helpdesk | ✅ Posted | [Open](https://www.facebook.com/groups/595835654324195/permalink/2267038780537199/) |
+| Viera, FL Buy - Sell - Trade - Barter. Classifieds | ✅ Posted | [Open](https://www.facebook.com/groups/3128755190571257/permalink/28937556175931138/) |
+| Port St John- Keep the locals going | ✅ Posted | [Open](https://www.facebook.com/groups/975126565865548/permalink/28958945363723626/) |
+| VERO BEACH SEBASTIAN BUSINESS SHARE PAGE | ✅ Posted | [Open](https://www.facebook.com/groups/1418986725074673/permalink/4039963352976984/) |
+| Best of Brevard | ✅ Posted | [Open](https://www.facebook.com/groups/292199276955893/permalink/1082905657885247/) |
+| Merritt Island, Cape Canaveral & Cocoa Beach Classified | ✅ Posted | [Open](https://www.facebook.com/groups/merrittislandclassified/permalink/29707836762140160/) |
+| Brevard Business Network Group | ✅ Posted | [Open](https://www.facebook.com/groups/brevardb2bnetwork/permalink/28838443515750426/) |
+| I Love Cocoa / Cocoa Beach | ✅ Posted | [Open](https://www.facebook.com/groups/191439686070421/permalink/1554073089807067/) |
+| Titusville FL Buzz | ✅ Posted | [Open](https://www.facebook.com/groups/titusvilleflbuzz/permalink/1990509628531983/) |
+| Melbourne Florida Business Owners | ✅ Posted | [Open](https://www.facebook.com/groups/239560922420583/permalink/1079438018432865/) |
+| Merritt Island Veterans own business | ✅ Posted | [Open](https://www.facebook.com/groups/976155749537087/permalink/2560467284439251/) |
+| North & South Banana River Dr & Newfound Harbor, Merritt Island | ✅ Posted | [Open](https://www.facebook.com/groups/eastmerrittisland/permalink/1984449898917362/) |
+| Entrepreneurs of Brevard County | ✅ Posted | [Open](https://www.facebook.com/groups/731516620239671/permalink/28769751539322803/) |
+| Merritt Island Small Businesses Support | ✅ Posted | [Open](https://www.facebook.com/groups/398573585244344/permalink/1616888780079479/) |
+| Merritt Island Community and News | ✅ Posted | [Open](https://www.facebook.com/groups/1164298141470075/permalink/1744658620100688/) |
+| Brevard/Indian River Directory Business Advertisements and Recommendations | ✅ Posted | [Open](https://www.facebook.com/groups/2320962974716773/permalink/4736886369791076/) |
+| BREVARD BUSINESS & EVENTS | ✅ Posted | [Open](https://www.facebook.com/groups/365439521894637/permalink/1610215024083741/) |
+| East Viera Community | ✅ Posted | [Open](https://www.facebook.com/groups/eastviera/permalink/1478797417455571/) |
+| Before and after | ✅ Posted | [Open](https://www.facebook.com/groups/httpswww.facebook.comhomeimprovement.ctr/permalink/1437225838501359/) |
+| Port St. John Anything and Everything | ✅ Posted | [Open](https://www.facebook.com/groups/569118701056621/permalink/1754133509221795/) |
+| Rockledge Florida Advertising Network | ✅ Posted | [Open](https://www.facebook.com/groups/2117989604954007/permalink/28457477980578477/) |
+| Support Cocoa Beach, Cape Canaveral & Merritt Island Small Businesses | ✅ Posted | [Open](https://www.facebook.com/groups/249332029793412/permalink/2145896876803575/) |
+| Brevard Women's Businesses | ✅ Posted | [Open](https://www.facebook.com/groups/1403168729989129/permalink/4044633532509289/) |
+| Port St Lucie Business Recommendations | ✅ Posted | [Open](https://www.facebook.com/groups/547350231547983/permalink/1096602536622747/) |
+| Rockledge Community | ✅ Posted | [Open](https://www.facebook.com/groups/330445375279935/permalink/1638204661170660/) |
+| Viera and Suntree Friends and Families | ✅ Posted | [Open](https://www.facebook.com/groups/944646273269926/permalink/1707759390291940/) |
+| Cape Canaveral on the Coast | ✅ Posted | [Open](https://www.facebook.com/groups/467231476962503/permalink/3037715389914086/) |
+| It's all about Brevard | ✅ Posted | [Open](https://www.facebook.com/groups/3582253378732698/permalink/4254675171490512/) |
+| Port st lucie connections | ✅ Posted | [Open](https://www.facebook.com/groups/423174494080645/permalink/1053191491078939/) |
+| Vero Beach & Sebastian Professionals | ✅ Posted | [Open](https://www.facebook.com/groups/1912382218985739/permalink/4529489827274952/) |
+| Vero Beach Florida Local | ✅ Posted | [Open](https://www.facebook.com/groups/895206968587281/permalink/1572198140888157/) |
+| Port St. John Anything and Everything UNCENSORED | ✅ Posted | [Open](https://www.facebook.com/groups/1209662906792408/permalink/1737641543994539/) |
+| Vero Beach Recs and Locals | ✅ Posted | [Open](https://www.facebook.com/groups/485436807754361/permalink/1106773152287387/) |
+| Port St John Anything and Everything (2nd) | ✅ Posted | [Open](https://www.facebook.com/groups/803837118131282/permalink/1624361809412138/) |
+| Palm Bay Florida What's going on??? | ✅ Posted | [Open](https://www.facebook.com/groups/100866903711628/permalink/2639021416562818/) |
+| Vero Beach Small Business Group | ✅ Posted | [Open](https://www.facebook.com/groups/1579331775496494/permalink/28422220694114238/) |
+| Vero Beach Business Advertisements | ✅ Posted | [Open](https://www.facebook.com/groups/966623277022158/permalink/2955876284763504/) |
+| Port St Lucie Business Advertising & recommendations | ✅ Posted | [Open](https://www.facebook.com/groups/673247381358803/permalink/1464151402268393/) |
+| Whats Happening In Melbourne | ✅ Posted | [Open](https://www.facebook.com/groups/whatshappeninginmelbourne/permalink/28201581229538071/) |
+| Services in MELBOURNE FL | ✅ Posted | [Open](https://www.facebook.com/groups/1223739761672049/permalink/2041100163269334/) |
+| Small businesses Melbourne | ✅ Posted | [Open](https://www.facebook.com/groups/934188401447367/permalink/1627190598813807/) |
+| Brevard / Space Coast Business Networking | ✅ Posted | [Open](https://www.facebook.com/groups/BrevardBusinessNetworking/permalink/2915456228820251/) |
+| The Renegade Home | ✅ Posted | [Open](https://www.facebook.com/groups/860374858852340/permalink/1417609483128872/) |
+| Merritt Island, Fl Shop Small Businesses | ✅ Posted | [Open](https://www.facebook.com/groups/984343573250800/permalink/1698846758467141/) |
+| Vero Beach Small business Support | ✅ Posted | [Open](https://www.facebook.com/groups/1139321861189219/permalink/1687306233057443/) |
+| Palm Bay & Melbourne FL Business Network | ✅ Posted | [Open](https://www.facebook.com/groups/1277108953505512/permalink/1731528494730220/) |
+| Melbourne Fl Advertising Group | ✅ Posted | [Open](https://www.facebook.com/groups/789618397899701/permalink/3300108053517377/) |
+| Promote Your Small Business - Brevard (FL) | ✅ Posted | [Open](https://www.facebook.com/groups/771148177428590/permalink/1786257165917681/) |
+| Destination Brevard's Group Page | ✅ Posted | [Open](https://www.facebook.com/groups/DestinationBrevard/permalink/2053061598679991/) |
+| Support Small businesses In Brevard | ✅ Posted | [Open](https://www.facebook.com/groups/802755270203251/permalink/2526148974530530/) |
+| Everything Brevard | ✅ Posted | [Open](https://www.facebook.com/groups/1362453554197442/permalink/2625388291237289/) |
+| Everything Brevard, FL | ✅ Posted | [Open](https://www.facebook.com/groups/EverythingBrevard/permalink/28842290975410063/) |
+| Vero Beach Friendly Neighborhood Page | ✅ Posted | [Open](https://www.facebook.com/groups/834602647423608/permalink/2127634918120368/) |
+| Palm Bay Florida | ✅ Posted | [Open](https://www.facebook.com/groups/acityinflorida/permalink/10163546650967644/) |
+| PORT ST. LUCIE RECOMMENDATIONS | ✅ Posted | [Open](https://www.facebook.com/groups/1174823293639953/permalink/1935307954258146/) |
+| Rockledge, Florida Community Updates & News | ✅ Posted | [Open](https://www.facebook.com/groups/284654915338973/permalink/2617597435378031/) |
+| Cape Canaveral and Cocoa Beach Communities | ✅ Posted | [Open](https://www.facebook.com/groups/capecanaveralcocoabeach/permalink/10162152402016581/) |
+
+</details>

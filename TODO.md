@@ -10,7 +10,7 @@ Open tasks as of November 28, 2026 (America/New_York). Checked items are already
 
 ## Design Assistant hire
 
-- [x] Google Business "NOW HIRING" post is live
+- [ ] Wait for Google to review the Design Assistant "NOW HIRING" post
 - [ ] Watch Indeed job [18857a44ab3b](https://www.indeed.com/viewjob?jk=18857a44ab3b) until the flagged review is finished
 - [ ] When Behance job 373535 is approved, take the old post down, and save the new URL
 - [ ] After Valencia approves the employer account, update that post to the final wording, phone, and email
@@ -21,21 +21,22 @@ Open tasks as of November 28, 2026 (America/New_York). Checked items are already
 - [ ] Save Facebook post links for the Design Assistant groups
 - [ ] Post on Full Sail, Florida Tech, IRSC, Daytona State, and Keiser boards
 - [ ] Handshake for EFSC, UCF, and Seminole stays on hold until there is a work email to use
-- [ ] Post on Nextdoor, Instagram, Jooble, Reddit (r/brevardfl and r/melbourne_fl), CareerSource job fairs, and Space Coast EDC Career Launchpad
+- [ ] Post on Instagram, Jooble, Reddit r/brevardfl, CareerSource job fairs, and Space Coast EDC Career Launchpad
 
 ## Subcontractor recruiting
 
 - [x] Alignable Cocoa post is live
+- [x] LinkedIn post from John's profile is live
 - [ ] Wait for Google to review the subcontractor Google Business post (Call now button, 633 S Cocoa Blvd)
-- [ ] Post on the planned free sites: Indeed (1099), Nextdoor, Snagajob, Jooble, LinkedIn page, Instagram, Reddit (r/brevardfl and r/melbourne_fl), CareerSource fairs, Space Coast EDC Career Launchpad, and Patch classifieds (free post only, do not buy a Jobcase listing)
+- [ ] Finish the Snagajob listing once the card is on file (unsponsored only)
+- [ ] Wait for Patch to finish reviewing the Cocoa Beach classifieds post (free Gigs & Services only)
+- [ ] Post on the planned free sites: Indeed (1099), Jooble, LinkedIn page, Instagram, CareerSource fairs, and Space Coast EDC Career Launchpad
 - [ ] Ask at local supply desks (Floor & Decor Melbourne, Ferguson Home Melbourne, Home Depot Merritt Island Pro desk)
 - [ ] Find and join more Brevard and Treasure Coast groups (this is queued). Hold off on more posting in the groups already done, since posting is paused.
 - [ ] Recover any remaining October 5, 2026 post links (70 were posted; 59 are saved) and any older June posts still in the activity log
 - [ ] Fill in or build out the HighLevel "PPP | Hiring Pipeline" (it exists but is empty, and there is no hire page yet)
 - [ ] Link social channels in Postiz (the app is connected, but no channels are linked yet)
 - [ ] Keep the dashboards as the source of the full contact list, and update the public totals here when counts change
-- [x] Facebook Marketplace Jobs is not offered (Facebook removed that listing type)
-- [ ] Do not post on Craigslist
 
 ## Tools
 
