@@ -35,18 +35,18 @@ This list is the part time design job we are hiring for.
 | PostJobFree | ✅ Live | [Open](https://www.postjobfree.com/job/ej0mc3/part-time-kitchen-bath-merritt-island-fl) |
 | Alignable Cocoa | ✅ Live | [Open](https://www.alignable.com/groups/cocoa-fl/18487714-1795879064) |
 | Reddit r/brevardfl | ✅ Live | [Open](https://www.reddit.com/r/brevardfl/comments/1y7pmev/part_time_design_assistant_kitchen_bath_and/) |
+| LinkedIn page / feed post (John's profile) | ✅ Live | [Open](https://www.linkedin.com/feed/update/urn:li:activity:7532476906554822657/) |
 | LinkedIn job | ⏳ In review (up to 24h) | Link once live |
 | Google hiring post | ⏳ Pending Google review | Link once live |
 | Behance | ⏳ Under review | Link once live |
 | Snagajob | ⏳ Pending: needs a card on file | Link once live |
 | Valencia College | ⏳ Waiting on account approval | Link once live |
 | CareerSource Brevard | ⏳ Waiting on John to send | Link once live |
-| LinkedIn page | 📝 Planned | Link once live |
 | School boards | 📝 Planned | Link once live |
 | Instagram | 📝 Planned | Link once live |
 | Jooble | 📝 Planned | Link once live |
 | CareerSource fair | 📝 Planned | Link once live |
-| EDC Career Launchpad | 📝 Planned | Link once live |
+| EDC Career Launchpad | ⚪ Setting up: free via EDC, access request drafted | No link yet |
 
 <details>
 <summary>Facebook groups (12), posted as the Picture Perfect Projects Page</summary>
@@ -94,7 +94,7 @@ This list is for tradespeople who want to work with us.
 | LinkedIn page | 📝 Planned | Link once live |
 | Instagram | 📝 Planned | Link once live |
 | CareerSource fair | 📝 Planned | Link once live |
-| EDC Career Launchpad | 📝 Planned | Link once live |
+| EDC Career Launchpad | ⚪ Setting up: free via EDC, access request drafted | No link yet |
 | Supply desks | 📝 Planned | Link once live |
 
 <details>
