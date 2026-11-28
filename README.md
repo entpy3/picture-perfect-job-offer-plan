@@ -43,11 +43,10 @@ This list is the part time design job we are hiring for.
 | Behance | 🟡 ![Under review](https://img.shields.io/badge/-Under%20review-yellow) | Link once live |
 | Snagajob | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) needs a card on file | Link once live |
 | Valencia College | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Waiting on account approval | Link once live |
-| CareerSource Brevard | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Waiting on John to send | Link once live |
+| CareerSource Brevard | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Job order sent 11/28; CareerSource posting it on Employ Florida | Link once live |
 | School boards | 📝 Planned | Link once live |
-| Instagram | 📝 Planned | Link once live |
 | Jooble | 📝 Planned | Link once live |
-| CareerSource fair | 📝 Planned | Link once live |
+| Florida Tech (Career Forge) | ⚪ Setting up: employer account in verification | No link yet |
 | EDC Career Launchpad | ⚪ Setting up: free via EDC, access request drafted | No link yet |
 
 <details>
@@ -95,7 +94,6 @@ This list is for tradespeople who want to work with us.
 | Jooble | 📝 Planned | Link once live |
 | LinkedIn page | 📝 Planned | Link once live |
 | Instagram | 📝 Planned | Link once live |
-| CareerSource fair | 📝 Planned | Link once live |
 | EDC Career Launchpad | ⚪ Setting up: free via EDC, access request drafted | No link yet |
 | Supply desks | 📝 Planned | Link once live |
 
