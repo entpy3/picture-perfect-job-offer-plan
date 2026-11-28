@@ -53,7 +53,7 @@ Updated Nov 28, 2026.
 | Jooble | 📝 Planned | [Open](https://my.jooble.org/post-a-job) |
 | LinkedIn page | 📝 Planned | [Open](https://www.linkedin.com/) |
 | Instagram | 📝 Planned | [Open](https://www.instagram.com/) |
-| Reddit r/brevardfl | 📝 Planned | [Open](https://www.reddit.com/r/brevardfl) |
+| Reddit r/brevardfl | ✅ Live | [Open](https://www.reddit.com/r/brevardfl/comments/1y7pbdb/cocoa_kitchen_and_bath_shop_looking_for/) |
 | Reddit r/melbourne_fl | 📝 Planned | [Open](https://www.reddit.com/r/melbourne_fl/) |
 | CareerSource fair | 📝 Planned | [Open](https://careersourcebfv.com/business/business-services-overview/) |
 | EDC Career Launchpad | 📝 Planned | [Open](https://spacecoastsalutes.com/career-launchpad/) |
