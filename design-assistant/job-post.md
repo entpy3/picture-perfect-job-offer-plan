@@ -36,7 +36,7 @@ This is the full post used on job boards (Indeed, PostJobFree, and similar sites
 
 ## Facebook version
 
-This shorter version is what the Hire bot posted in Facebook groups from the Picture Perfect Projects Kitchen & Bath page, with the logo. Several groups remove posts that have web links, so this version has none. It also includes the driver’s license requirement.
+This shorter version is what was posted in Facebook groups from the Picture Perfect Projects Kitchen & Bath page, with the logo. Several groups remove posts that have web links, so this version has none. It also includes the driver’s license requirement.
 
 > NOW HIRING: Part-Time Design Assistant – $20/hr 🏠✨
 >

@@ -1,6 +1,6 @@
 # Design Assistant job boards
 
-A plain list of every place the Hire bot has posted, started, or planned for the Design Assistant job, as of **November 28, 2026** (America/New_York). Dates are that same day unless noted.
+A plain list of every place this plan has posted, started, or planned for the Design Assistant job, as of **November 28, 2026** (America/New_York). Dates are that same day unless noted.
 
 If a link is missing, we did not have a public URL when this page was written.
 
@@ -16,7 +16,7 @@ If a link is missing, we did not have a public URL when this page was written.
 | CareerSource Brevard | [Hire page](https://careersourcebfv.com/business/hire/) | Draft email ready to send; not sent | Nov 28, 2026 | A job-order email, signed John, with the updated phone and 2020 wording, is waiting in the en.tpy3@gmail.com Drafts folder. Nothing has been sent. Do not send any older draft. |
 | Snagajob | Listing URL not saved | Posted (free, no sponsorship) | Nov 28, 2026 | Applications go to en.tpy3@gmail.com. Listing shows (321) 334-4212. There was no remodeling or interior design category, so it was filed under Graphic Designers. |
 | Alignable | [Business profile](https://www.alignable.com/cocoa-fl/picture-perfect-stones?user=18487714) | Profile is up; job is **not posted** | Nov 28, 2026 | Profile is in the Cocoa community as Picture Perfect Stones. A shorter post was drafted (see [job-post.md](job-post.md)). Waiting on John to approve it. |
-| Google Business Profile | [Google Business](https://www.google.com/business/) | Planned; not confirmed posted | Nov 28, 2026 | John asked for a “We’re hiring” post on the Google listing. The Hire bot planned to do this. No later confirmation that it went up. |
+| Google Business Profile | [Google Business](https://www.google.com/business/) | Planned; not confirmed posted | Nov 28, 2026 | John asked for a “We’re hiring” post on the Google listing. This was planned as part of the job offer plan. No later confirmation that it went up. |
 | Handshake | — | Skipped for now | Nov 28, 2026 | Needs a work email, not Gmail. Without it, the post will not reach the Daytona State, Eastern Florida State, Seminole State, or UCF Handshake boards. |
 | Craigslist Space Coast | — | Not posted | Nov 28, 2026 | This would cost money. It was discussed, but nothing has been paid or posted. |
 
@@ -36,7 +36,7 @@ Posted from the **Picture Perfect Projects Kitchen & Bath** page, with (321) 334
 | Palm Bay & Melbourne Business Network | [Open group](https://www.facebook.com/groups/1277108953505512/) |
 | Everything Brevard | [Open group](https://www.facebook.com/groups/1362453554197442/) |
 
-“Everything Brevard” may refer to [this group](https://www.facebook.com/groups/1362453554197442/) or to [Everything Brevard, FL](https://www.facebook.com/groups/EverythingBrevard/). The Hire bot named it only as “Everything Brevard.”
+“Everything Brevard” may refer to [this group](https://www.facebook.com/groups/1362453554197442/) or to [Everything Brevard, FL](https://www.facebook.com/groups/EverythingBrevard/). The notes named it only as “Everything Brevard.”
 
 ### Waiting on group admins to approve the post
 
@@ -82,4 +82,4 @@ No Facebook groups were found for Valencia, Daytona State, Seminole State, Flori
 | Nextdoor | — | Mentioned early as a possible local business post. Not confirmed posted. |
 | NKBA job board | — | Mentioned early. Not confirmed posted. |
 
-Places the Hire bot recommended skipping: Glassdoor and SimplyHired (they repeat the Indeed post); Dribbble and Coroflot (they charge); Monster’s free tier (caps at 3 applicants).
+Places recommended to skip: Glassdoor and SimplyHired (they repeat the Indeed post); Dribbble and Coroflot (they charge); Monster’s free tier (caps at 3 applicants).

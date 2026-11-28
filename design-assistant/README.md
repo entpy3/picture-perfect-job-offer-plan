@@ -2,7 +2,7 @@
 
 **What this is:** Picture Perfect Projects (posted as Picture Perfect Stones) is hiring a **part-time Design Assistant**. Design students are the first choice, but you do not have to be a student.
 
-This work is handled by John’s **Hire bot**. It is separate from [collecting subcontractors](../subcontractors/).
+This work is tracked in the Picture Perfect Job Offer Plan. It is separate from [collecting subcontractors](../subcontractors/).
 
 ## The role, in short
 

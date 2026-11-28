@@ -1,6 +1,6 @@
 # Design Assistant hiring checklist
 
-A simple path for the part-time Design Assistant role. The Hire bot handles this work.
+A simple path for the part-time Design Assistant role. This is tracked in the Picture Perfect Job Offer Plan.
 
 ## 1. Keep the post consistent
 

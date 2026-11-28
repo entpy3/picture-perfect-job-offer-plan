@@ -6,7 +6,15 @@ A dated timeline of what has already been done. Newest entries are at the top. A
 
 ## Saturday, November 28, 2026
 
-- This GitHub repo went live and public at [entpy3/picture-perfect-projects-hire-bot](https://github.com/entpy3/picture-perfect-projects-hire-bot).
+- The public repo was renamed to [entpy3/picture-perfect-job-offer-plan](https://github.com/entpy3/picture-perfect-job-offer-plan) (Picture Perfect Job Offer Plan). The README was cut down to a short intro and a three-column status chart that fits on the page with no sideways scrolling.
+- The Alignable subcontractor post is live: [Cocoa group post](https://www.alignable.com/groups/cocoa-fl/18487714-1795880931).
+- The Design Assistant "NOW HIRING" post on Google Business is live (listing at 633 S Cocoa Blvd).
+- A Google Business post for subcontractors was submitted and is pending Google review (Call now button, same listing).
+- Facebook Marketplace Jobs is not offered. Facebook removed that listing type.
+- Devin is signed in. Claude Code and Codex are ready on the bot computer.
+- New free places were researched and added to the status chart and to the posting-sites list, including Space Coast EDC Career Launchpad, Patch classifieds (free basic posts only), Jooble, Instagram, Nextdoor, LinkedIn page posts, Reddit r/melbourne_fl, CareerSource job fairs, and local supply desks.
+
+- This GitHub repo went live and public at [entpy3/picture-perfect-job-offer-plan](https://github.com/entpy3/picture-perfect-job-offer-plan).
 - John asked to keep a short intro and put a full status chart first, and to drop the rest of the README. The README was rewritten that way.
 - The Claude subcontractor tracker is shared with the data built in: [dashboard](https://claude.ai/artifact/68JBaxTx7WrJuURo3LkbJn). Counts are 48 on the list, 44 need a call, 2 said no, 0 hired.
 - A live backup dashboard was put up on Cloudflare at [ppp-subcontractors.en-tpy3.workers.dev](https://ppp-subcontractors.en-tpy3.workers.dev).
@@ -14,7 +22,7 @@ A dated timeline of what has already been done. Newest entries are at the top. A
 - The Indeed Design Assistant post is live as job [18857a44ab3b](https://www.indeed.com/viewjob?jk=18857a44ab3b). It is still flagged after an edit and is being watched.
 - A new Behance post (job 373535) is under review.
 - An Alignable Cocoa group page is at [this link](https://www.alignable.com/groups/cocoa-fl/18487714-1795879064).
-- A Google Business "We're hiring" post is in progress on the en.tpy3 account.
+- A Google Business "NOW HIRING" post for the Design Assistant later went live on the 633 S Cocoa Blvd listing. A separate subcontractor post on that listing was submitted and is pending Google review.
 - A free LinkedIn job from John's personal account is planned.
 - School boards still planned: Full Sail, Florida Tech, IRSC, Daytona State, and Keiser. Handshake for EFSC, UCF, and Seminole still needs a work email.
 - Further Facebook posting of the subcontractor ad is paused (the October 5 post already went to 70 groups). Finding and joining more groups is queued.
@@ -23,7 +31,7 @@ A dated timeline of what has already been done. Newest entries are at the top. A
 - Postiz is connected, but no social channels are linked.
 - Claude Code and Codex are installed on the bot computer. Devin sign in is still pending.
 
-- Started this public GitHub project, **Picture Perfect Projects Hire Bot**, so the group lists, post wording, workflows, and history are easy for anyone to read.
+- Started this public GitHub project, **Picture Perfect Job Offer Plan**, so the group lists, post wording, workflows, and history are easy for anyone to read.
 - Saved the Facebook group list (59 October 5 subcontractor post links, 1 older post, and 6 job-group links).
 - Rebuilt a shareable copy of the subcontractor dashboard for Carlos after the published Claude link showed up empty (Claude keeps the contacts in John’s account). The full contact list is still private and is not in this repo.
 - John asked to send Carlos the whole dashboard, not a spreadsheet, and to keep the contacts in the dashboard he already built, with its filters.
@@ -33,7 +41,7 @@ A dated timeline of what has already been done. Newest entries are at the top. A
 - A plan was made to post the contractor ad in more free places (Marketplace Jobs, the existing groups, Nextdoor, Indeed, and free contractor boards). Marketplace Jobs and a wider contractor repost had not been finished when this log was written.
 - Finding and joining more Brevard and Treasure Coast groups (as the page, or as John when needed) was planned and not finished.
 
-### Design Assistant hire (Hire bot, same day)
+### Design Assistant hire (same day)
 
 - Wrote the long job post and a shorter Facebook version. The 2020 Design line was changed to: “experience with 2020 is preferred, but a student ready to learn it is welcome too.”
 - Set the office phone on the posts to **(321) 334-4212**, and the apply email to **en.tpy3@gmail.com**.
