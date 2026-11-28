@@ -46,7 +46,7 @@ This list is the part time design job we are hiring for.
 | CareerSource Brevard | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Job order sent 11/28; CareerSource posting it on Employ Florida | Link once live |
 | School boards | 📝 Planned | Link once live |
 | Jooble | 📝 Planned | Link once live |
-| Florida Tech (Career Forge) | ⚪ Setting up: employer account in verification | No link yet |
+| Florida Tech (Career Forge) | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Posted, Florida Tech approving | Link once approved |
 | EDC Career Launchpad | ⚪ Setting up: free via EDC, access request drafted | No link yet |
 
 <details>
