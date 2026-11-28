@@ -1,25 +1,20 @@
 # Picture Perfect Job Offer Plan
 
+<p align="center">
+<a href="https://pictureperfectprojects321.com/joinourteam"><img src="https://img.shields.io/badge/APPLY%20%E2%80%94%20DESIGN%20ASSISTANT-pictureperfectprojects321.com%2Fjoinourteam-2ea44f?style=for-the-badge" height="60" alt="Apply — Design Assistant"></a>
+</p>
+<p align="center"><b><a href="https://pictureperfectprojects321.com/joinourteam">https://pictureperfectprojects321.com/joinourteam</a></b></p>
+
+<p align="center">
+<a href="https://pictureperfectprojects321.com/contractors"><img src="https://img.shields.io/badge/APPLY%20%E2%80%94%20SUBCONTRACTORS-pictureperfectprojects321.com%2Fcontractors-6B5A3E?style=for-the-badge" height="60" alt="Apply — Subcontractors"></a>
+</p>
+<p align="center"><b><a href="https://pictureperfectprojects321.com/contractors">https://pictureperfectprojects321.com/contractors</a></b></p>
+
 ![Picture Perfect Projects Kitchen and Bath, Cocoa and Merritt Island, Florida](assets/banner.svg)
 
 Picture Perfect Projects is a kitchen and bath company in Cocoa and Merritt Island, Florida. This page shows where we have posted two separate offers, and the status of each one.
 
-<div align="center">
-
-[![Apply for the design job](https://img.shields.io/badge/Apply_for_the_design_job-1A2744?style=for-the-badge)](https://pictureperfectprojects321.com/joinourteam)
-[![Apply as a subcontractor](https://img.shields.io/badge/Apply_as_a_subcontractor-6B5A3E?style=for-the-badge)](https://pictureperfectprojects321.com/contractors)
-
-**[Apply for the design job](https://pictureperfectprojects321.com/joinourteam)**
-&nbsp;&nbsp;·&nbsp;&nbsp;
-**[Apply as a subcontractor](https://pictureperfectprojects321.com/contractors)**
-
-</div>
-
 Updated Nov 28, 2026.
-
-**Legend:** ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) (green) &nbsp;·&nbsp; 🟡 ![In review](https://img.shields.io/badge/-In%20review-yellow) / ![Pending](https://img.shields.io/badge/-Pending-yellow) (yellow) &nbsp;·&nbsp; ⚪ ![Setting up](https://img.shields.io/badge/-Setting%20up-lightgrey) (grey)
-
-*Facebook, Alignable and LinkedIn links may ask you to sign in. A signed-in browser is gathering the exact public post URLs where a guest only sees a group page or a sign-up wall.*
 
 ---
 
@@ -27,7 +22,10 @@ Updated Nov 28, 2026.
 
 ## 🎨 Design Assistant Hire
 
-![Design Assistant Hire](https://img.shields.io/badge/Design_Assistant-Hire-1A2744?style=for-the-badge)
+<p align="center">
+<a href="https://pictureperfectprojects321.com/joinourteam"><img src="https://img.shields.io/badge/APPLY%20%E2%80%94%20DESIGN%20ASSISTANT-pictureperfectprojects321.com%2Fjoinourteam-2ea44f?style=for-the-badge" height="60" alt="Apply — Design Assistant"></a>
+</p>
+<p align="center"><b><a href="https://pictureperfectprojects321.com/joinourteam">https://pictureperfectprojects321.com/joinourteam</a></b></p>
 
 This list is the part time design job we are hiring for.
 
@@ -51,7 +49,7 @@ This list is the part time design job we are hiring for.
 | Keiser University (College Central) | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Account approval | up to 2 business days | Link once live |
 | EDC Career Launchpad | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) access request with Space Coast EDC | usually 1 to 3 days | No link yet |
 
-<p align="center"><img src="https://img.shields.io/badge/%F0%9F%91%87%20CLICK%20BELOW%20TO%20SEE%2012%20FACEBOOK%20POSTS%20%F0%9F%91%87-brightgreen?style=for-the-badge&labelColor=brightgreen" height="48" alt="Click below to see Facebook posts"></p>
+<p align="center"><img src="https://img.shields.io/badge/%F0%9F%91%87%20CLICK%20BELOW%20TO%20SEE%2010%20FACEBOOK%20POSTS%20%F0%9F%91%87-brightgreen?style=for-the-badge&labelColor=brightgreen" height="48" alt="Click below to see Facebook posts"></p>
 
 <details>
 <summary><b>👉 CLICK HERE: Facebook groups (10), posted as the Picture Perfect Projects Page</b></summary>
@@ -77,7 +75,10 @@ This list is the part time design job we are hiring for.
 
 ## 🔨 Subcontractors Wanted
 
-![Subcontractors Wanted](https://img.shields.io/badge/Subcontractors-Wanted-6B5A3E?style=for-the-badge)
+<p align="center">
+<a href="https://pictureperfectprojects321.com/contractors"><img src="https://img.shields.io/badge/APPLY%20%E2%80%94%20SUBCONTRACTORS-pictureperfectprojects321.com%2Fcontractors-6B5A3E?style=for-the-badge" height="60" alt="Apply — Subcontractors"></a>
+</p>
+<p align="center"><b><a href="https://pictureperfectprojects321.com/contractors">https://pictureperfectprojects321.com/contractors</a></b></p>
 
 This list is for tradespeople who want to work with us.
 
