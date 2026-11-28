@@ -17,6 +17,8 @@ Picture Perfect Projects is a kitchen and bath company in Cocoa and Merritt Isla
 
 Updated Nov 28, 2026.
 
+**Legend:** ✅ Live (green) &nbsp;·&nbsp; 🟡 ![In review](https://img.shields.io/badge/-In%20review-yellow) / ![Pending](https://img.shields.io/badge/-Pending-yellow) (yellow) &nbsp;·&nbsp; ⚪ Setting up / Coming soon / Scheduled (grey)
+
 ---
 
 <div align="center">
@@ -36,12 +38,12 @@ This list is the part time design job we are hiring for.
 | Alignable Cocoa | ✅ Live | [Open](https://www.alignable.com/groups/cocoa-fl/18487714-1795879064) |
 | Reddit r/brevardfl | ✅ Live | [Open](https://www.reddit.com/r/brevardfl/comments/1y7pmev/part_time_design_assistant_kitchen_bath_and/) |
 | LinkedIn page / feed post (John's profile) | ✅ Live | [Open](https://www.linkedin.com/feed/update/urn:li:activity:7532476906554822657/) |
-| LinkedIn job | ⏳ In review (up to 24h) | Link once live |
-| Google hiring post | ⏳ Pending Google review | Link once live |
-| Behance | ⏳ Under review | Link once live |
-| Snagajob | ⏳ Pending: needs a card on file | Link once live |
-| Valencia College | ⏳ Waiting on account approval | Link once live |
-| CareerSource Brevard | ⏳ Waiting on John to send | Link once live |
+| LinkedIn job | 🟡 ![In review](https://img.shields.io/badge/-In%20review-yellow) (up to 24h) | Link once live |
+| Google hiring post | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Google review | Link once live |
+| Behance | 🟡 ![Under review](https://img.shields.io/badge/-Under%20review-yellow) | Link once live |
+| Snagajob | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) needs a card on file | Link once live |
+| Valencia College | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Waiting on account approval | Link once live |
+| CareerSource Brevard | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Waiting on John to send | Link once live |
 | School boards | 📝 Planned | Link once live |
 | Instagram | 📝 Planned | Link once live |
 | Jooble | 📝 Planned | Link once live |
@@ -60,11 +62,11 @@ This list is the part time design job we are hiring for.
 | Full Sail Jobs | ✅ Live | [Open](https://www.facebook.com/groups/105630869817054/) |
 | Palm Bay & Melbourne Business Network | ✅ Live | [Open](https://www.facebook.com/groups/1277108953505512/) |
 | Everything Brevard | ✅ Live | [Open](https://www.facebook.com/groups/1362453554197442/) |
-| Brevard Job Search | ⏳ Waiting on admin | [Open](https://www.facebook.com/groups/BrevardJobSearch/) |
-| Job offers in Palm Bay | ⏳ Waiting on admin | [Open](https://www.facebook.com/groups/978379988992752/) |
-| Jobs Orlando | ⏳ Waiting on admin | [Open](https://www.facebook.com/groups/jobsinorlando/) |
-| Promote Your Small Business Brevard | ⏳ Waiting on admin | [Open](https://www.facebook.com/groups/771148177428590/) |
-| Jobs in Florida | ⏳ Waiting on admin | Link once live |
+| Brevard Job Search | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Waiting on admin | [Open](https://www.facebook.com/groups/BrevardJobSearch/) |
+| Job offers in Palm Bay | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Waiting on admin | [Open](https://www.facebook.com/groups/978379988992752/) |
+| Jobs Orlando | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Waiting on admin | [Open](https://www.facebook.com/groups/jobsinorlando/) |
+| Promote Your Small Business Brevard | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Waiting on admin | [Open](https://www.facebook.com/groups/771148177428590/) |
+| Jobs in Florida | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Waiting on admin | Link once live |
 
 </details>
 
@@ -85,9 +87,9 @@ This list is for tradespeople who want to work with us.
 | Alignable post | ✅ Live | [Open](https://www.alignable.com/groups/cocoa-fl/18487714-1795880931) |
 | Reddit r/brevardfl | ✅ Live | [Open](https://www.reddit.com/r/brevardfl/comments/1y7pbdb/cocoa_kitchen_and_bath_shop_looking_for/) |
 | LinkedIn post (John's profile) | ✅ Live | [Open](https://www.linkedin.com/feed/update/urn:li:activity:7532475708326055936/) |
-| Google Business | ⏳ Pending Google review | Link once live |
-| Patch Cocoa Beach classifieds | ⏳ Pending: Patch reviewing (free, Gigs & Services) | Link once live |
-| Snagajob | ⏳ Pending: card on file in progress | Link once live |
+| Google Business | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Google review | Link once live |
+| Patch Cocoa Beach classifieds | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Patch reviewing (free, Gigs & Services) | Link once live |
+| Snagajob | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) card on file in progress | Link once live |
 | More Facebook groups | 📝 Planned | Link once live |
 | Indeed 1099 | 📝 Planned | Link once live |
 | Jooble | 📝 Planned | Link once live |
