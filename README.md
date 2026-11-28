@@ -90,7 +90,7 @@ This list is for tradespeople who want to work with us.
 | Patch Cocoa Beach classifieds | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Patch reviewing (free, Gigs & Services) | Link once live |
 | Snagajob | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) card on file in progress | Link once live |
 | More Facebook groups | 📝 Planned | Link once live |
-| Indeed 1099 | 📝 Planned | Link once live |
+| Indeed (contract, free) | 🟡 ![In review](https://img.shields.io/badge/-In%20review-yellow) Indeed reviewing | [Open](https://www.indeed.com/viewjob?jk=746ca213c7ad) |
 | Jooble | 📝 Planned | Link once live |
 | LinkedIn page | 📝 Planned | Link once live |
 | Instagram | 📝 Planned | Link once live |
