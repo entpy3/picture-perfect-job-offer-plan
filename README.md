@@ -21,17 +21,17 @@ This list is the part time design job we are hiring for.
 | Site | Status | Link |
 | --- | --- | --- |
 | Master job post | ✅ Ready | [Open](design-assistant/job-post.md) |
-| Indeed | ✅ Live | [Open](https://www.indeed.com/viewjob?jk=18857a44ab3b) |
+| Indeed | ✅ Live (flagged after edit, watching) | [Open](https://www.indeed.com/viewjob?jk=18857a44ab3b) |
 | PostJobFree | ✅ Live | [Open](https://www.postjobfree.com/job/ej0mc3/part-time-kitchen-bath-merritt-island-fl) |
-| Google hiring post | ✅ Live | [Open](https://www.google.com/maps/search/?api=1&query=633+S+Cocoa+Blvd,+Merritt+Island,+FL) |
-| Facebook groups | ✅ 7 live | [Open](design-assistant/job-boards.md) |
-| Snagajob | ⏳ Pending: Snagajob needs a card on file before it goes live | - |
-| Behance | ⏳ Pending | - |
-| Valencia College | ⏳ Pending | [Open](https://valenciacollege.edu/students/internship/employers/post-a-job.php) |
-| CareerSource Brevard | ⏳ Pending | [Open](https://careersourcebfv.com/business/hire/) |
-| Handshake | ⏳ Needs email | [Open](https://app.joinhandshake.com/) |
-| Alignable Cocoa | 📝 Planned | [Open](https://www.alignable.com/groups/cocoa-fl/18487714-1795879064) |
-| LinkedIn job | 📝 Planned | [Open](https://www.linkedin.com/post-a-job) |
+| Alignable Cocoa | ✅ Live | [Open](https://www.alignable.com/groups/cocoa-fl/18487714-1795879064) |
+| Facebook groups | ✅ Live in 7 | [Open](design-assistant/job-boards.md) |
+| LinkedIn job | ⏳ In review (up to 24h) | [Open](https://www.linkedin.com/hiring/plan/?jobId=4496031694) |
+| Google hiring post | ⏳ Pending Google review | [Open](https://www.google.com/maps/search/?api=1&query=633+S+Cocoa+Blvd,+Merritt+Island,+FL) |
+| Behance | ⏳ Under review | - |
+| Snagajob | ⏳ Pending: needs a card on file | - |
+| Facebook groups (admins) | ⏳ 5 waiting on admins | [Open](design-assistant/job-boards.md) |
+| Valencia College | ⏳ Waiting on account approval | [Open](https://valenciacollege.edu/students/internship/employers/post-a-job.php) |
+| CareerSource Brevard | ⏳ Waiting on John to send | [Open](https://careersourcebfv.com/business/hire/) |
 | LinkedIn page | 📝 Planned | [Open](https://www.linkedin.com/) |
 | School boards | 📝 Planned | [Open](design-assistant/job-boards.md) |
 | Nextdoor | 📝 Planned | [Open](https://business.nextdoor.com/en-us/getting-started/business-page) |
@@ -41,6 +41,12 @@ This list is the part time design job we are hiring for.
 | Reddit r/melbourne_fl | 📝 Planned | [Open](https://www.reddit.com/r/melbourne_fl/) |
 | CareerSource fair | 📝 Planned | [Open](https://careersourcebfv.com/business/business-services-overview/) |
 | EDC Career Launchpad | 📝 Planned | [Open](https://spacecoastsalutes.com/career-launchpad/) |
+| Handshake | ❌ Skipped: needs a work email | [Open](https://app.joinhandshake.com/) |
+| Monster | ❌ Skipped: $299/mo | - |
+| ASID | ❌ Skipped: $199 per job | - |
+| Craigslist | ❌ Skipped: paid | - |
+| Facebook Brevard and Surrounding Counties | ❌ Skipped: join pending | [Open](https://www.facebook.com/groups/163736147040880/) |
+| oviedobusiness | ❌ Skipped: no Pages | - |
 | Reddit r/Brevard | ❌ Skipped: that sub is Brevard, North Carolina | - |
 
 ---
