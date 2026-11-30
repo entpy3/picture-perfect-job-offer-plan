@@ -1,6 +1,6 @@
 # Design Assistant job boards
 
-A plain list of every place this plan has posted, started, or planned for the Design Assistant job, as of **November 28, 2026** (America/New_York). Dates are that same day unless noted.
+A plain list of every place this plan has posted, started, or planned for the Design Assistant job, as of **November 30, 2026** (America/New_York). Dates are that same day unless noted.
 
 If a link is missing, we did not have a public URL when this page was written.
 
@@ -8,45 +8,48 @@ If a link is missing, we did not have a public URL when this page was written.
 
 | Place | Link | Status | Date | Notes |
 | --- | --- | --- | --- | --- |
-| Indeed | Link once live | In review | Nov 28, 2026 | Free post, listed in Cocoa, FL. The public job page was not available on Nov 28, so this stays In review until there is a public URL. |
-| Behance (older post) | [Open listing](https://www.behance.net/joblist/fulltime/373531/Part-Time-Design-Assistant-(Design-Students-Welcome)-Kitchen-Bath-Interior-Design) | Under review; not public | Nov 28, 2026 | This first post went live, then could not be edited to the new phone number. A new post was created instead. Once the new one is approved, the old one should be taken down. |
-| Behance (newer post) | URL not saved | Under review; not public | Nov 28, 2026 | Posted with (321) 334-4212. Behance is reviewing both posts, so neither is public right now. |
+| LinkedIn job | [Open listing](https://www.linkedin.com/jobs/view/4496031694/) | Live | Nov 28, 2026 (active 3:36 PM) | Free post, job 4496031694. As of Nov 30 it had 21 views and 5 applicants. The post is being updated to Brevard County only, with a must-have screening question. The free post pauses after 14 days or 10 applicants. |
+| LinkedIn feed post (John's profile) | [Open post](https://www.linkedin.com/posts/john-canada-596a1b281_now-hiring-part-time-design-assistant-20-share-7532476905111855104-zcgi/) | Live | Nov 28, 2026 | Organic post from John's profile. |
+| Behance (older post, job 373531) | [Open listing](https://www.behance.net/joblist/fulltime/373531/Part-Time-Design-Assistant-(Design-Students-Welcome)-Kitchen-Bath-Interior-Design) | Live | Approved Nov 30, 2026, 8:24 AM | This first post could not be edited to the new phone number. Behance approved it on Nov 30, and it is the live listing. |
+| Behance (newer post, job 373535) | URL not saved | Not live: not approved | Nov 30, 2026, 8:24 AM | This was the post with (321) 334-4212. Behance said it did not meet Job Guidelines, so it was not posted. |
 | PostJobFree | [Open listing](https://www.postjobfree.com/job/ej0mc3/part-time-kitchen-bath-merritt-island-fl) | Live | Nov 28, 2026 | Free. Title was shortened so it shows in full as “Part-Time Kitchen & Bath Design Assistant.” Updated to (321) 334-4212 and the final 2020 Design line. The email is hidden on the site for spam protection; people apply through the site or call the office. Renew every 30 days. |
-| Valencia College job board | Employer post page: [Post a job](https://valenciacollege.edu/students/internship/employers/post-a-job.php) | Submitted; waiting on school approval | Nov 28, 2026 | Usually takes about 2 business days. Set to run through January 27, 2027. The live post may still have older contact details and older 2020 wording until the employer account is approved and the post can be edited. No approval email had arrived yet. |
-| CareerSource Brevard | [Hire page](https://careersourcebfv.com/business/hire/) | Pending | Nov 28, 2026 | The job-order email was sent on Nov 28 from en.tpy3@gmail.com to employersupport@careersourcebfv.com. Waiting for CareerSource to post it on Employ Florida. |
-| Snagajob | [Open listing](https://www.snagajob.com/jobs/1318900578) | Live | Nov 28, 2026 | Free, unsponsored. Applications go to en.tpy3@gmail.com. Listing shows (321) 334-4212. There was no remodeling or interior design category, so it was filed under Graphic Designers. |
+| Snagajob | [Open listing](https://www.snagajob.com/jobs/1318900578) | Live | Nov 28, 2026 | Free, unsponsored. Applications go to en.tpy3@gmail.com. Listing shows (321) 334-4212. There was no remodeling or interior design category, so it was filed under Graphic Designers. The Nov 23 to Nov 29 weekly report for the Picture Perfect Stones account showed 0 apply clicks and $0 spend. |
 | Alignable | [Cocoa group post](https://www.alignable.com/groups/cocoa-fl/18487714-1795879064) | Live | Nov 28, 2026 | Posted in the Cocoa community as Picture Perfect Stones. A guest view currently opens the Cocoa forum home, so a signed-in browser still needs the exact public post URL. |
-| Google Business Profile | [Google Business](https://www.google.com/business/) | Pending | Nov 28, 2026 | A hiring post was submitted and is in Google review. No public post URL yet. |
+| Indeed | Link once live | In review | Nov 28, 2026 | Free post, listed in Cocoa, FL, job 18857a44ab3b. The public job page was not available on Nov 28, and as of Nov 30 it is still flagged and not public. |
+| Valencia College job board | Employer post page: [Post a job](https://valenciacollege.edu/students/internship/employers/post-a-job.php) | Submitted; waiting on school approval | Nov 28, 2026 | Usually takes about 2 business days. Set to run through January 27, 2027. The live post may still have older contact details and older 2020 wording until the employer account is approved and the post can be edited. No approval email had arrived as of Nov 30. |
+| CareerSource Brevard | [Hire page](https://careersourcebfv.com/business/hire/) | Pending | Nov 28, 2026 | The job-order email was sent on Nov 28 from en.tpy3@gmail.com to employersupport@careersourcebfv.com. No reply had arrived as of Nov 30. Waiting for CareerSource to post it on Employ Florida. |
+| Google Business Profile | [Google Business](https://www.google.com/business/) | Pending | Nov 28, 2026 | A hiring post was submitted and is in Google review. No public post URL yet. No new status email as of Nov 30. |
+| Jooble | Link once live | Pending | Nov 28, 2026 | Site was down; retry later. No new status email as of Nov 30. |
+| Florida Tech (Career Forge) | Link once approved | Pending | Nov 28, 2026 | Posted; waiting on Florida Tech approval. No approval email as of Nov 30. |
+| Indian River State College (College Central) | Link once live | Pending | Account approved Nov 30, 2026, 8:55 AM | The employer account was approved. The Design Assistant job itself has not been posted yet. |
+| Keiser University (College Central) | Link once live | Pending | Nov 28, 2026 | Employer account is still waiting on approval. No approval email as of Nov 30. |
+| EDC Career Launchpad | No link yet | Pending | Nov 28, 2026 | Access request with Space Coast EDC. No new status email as of Nov 30. |
 | Handshake | — | Skipped for now | Nov 28, 2026 | Needs a work email, not Gmail. Without it, the post will not reach the Daytona State, Eastern Florida State, Seminole State, or UCF Handshake boards. |
 | Craigslist Space Coast | — | Not posted | Nov 28, 2026 | This would cost money. It was discussed, but nothing has been paid or posted. |
 
 ## Facebook groups (posted November 28, 2026)
 
-Posted from the **Picture Perfect Projects Kitchen & Bath** page, with (321) 334-4212 and the logo. Individual post links were not saved here.
+Posted from the **Picture Perfect Projects Kitchen & Bath** page, with (321) 334-4212 and the logo. Status below matches the public README as of Nov 30, 2026.
 
 ### Live now
 
-| Group | Group link |
+| Group | Post link |
 | --- | --- |
-| Jobs in Brevard County | [Open group](https://www.facebook.com/groups/2754281784868378/) |
-| UCF Jobs & Internships | [Open group](https://www.facebook.com/groups/912120222174420/) |
-| Space Coast Job Classifieds | [Open group](https://www.facebook.com/groups/1689647378007085/) |
-| Brevard County Job Network | [Open group](https://www.facebook.com/groups/204303687657014/) |
-| Full Sail Jobs & Opportunities | [Open group](https://www.facebook.com/groups/105630869817054/) |
-| Palm Bay & Melbourne Business Network | [Open group](https://www.facebook.com/groups/1277108953505512/) |
-| Everything Brevard | [Open group](https://www.facebook.com/groups/1362453554197442/) |
-
-“Everything Brevard” may refer to [this group](https://www.facebook.com/groups/1362453554197442/) or to [Everything Brevard, FL](https://www.facebook.com/groups/EverythingBrevard/). The notes named it only as “Everything Brevard.”
+| Jobs in Brevard County | [Open post](https://www.facebook.com/groups/2754281784868378/posts/4054148341548376/) |
+| Space Coast Job Classifieds | [Open post](https://www.facebook.com/groups/1689647378007085/posts/4117226145249184/) |
+| Palm Bay & Melbourne Business Network | [Open post](https://www.facebook.com/groups/1277108953505512/posts/1783535619529507/) |
+| Promote Your Small Business Brevard | [Open post](https://www.facebook.com/groups/771148177428590/posts/1839761167233947/) |
 
 ### Waiting on group admins to approve the post
 
 | Group | Group link |
 | --- | --- |
+| UCF Jobs & Internships | [Open group](https://www.facebook.com/groups/912120222174420/) |
+| Brevard County Job Network | [Open group](https://www.facebook.com/groups/204303687657014/) |
+| Full Sail Jobs | [Open group](https://www.facebook.com/groups/105630869817054/) |
 | Brevard Job Search | [Open group](https://www.facebook.com/groups/BrevardJobSearch/) |
 | Job offers in Palm Bay | [Open group](https://www.facebook.com/groups/978379988992752/) |
-| Jobs – Orlando & Central Florida | [Open group](https://www.facebook.com/groups/jobsinorlando/) |
-| Promote Your Small Business – Brevard | [Open group](https://www.facebook.com/groups/771148177428590/) |
-| Jobs in Florida | Group link not saved |
+| Jobs Orlando | [Open group](https://www.facebook.com/groups/jobsinorlando/) |
 
 ### Not posted yet
 

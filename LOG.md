@@ -4,6 +4,21 @@ A dated timeline of what has already been done. Newest entries are at the top. A
 
 ---
 
+## Monday, November 30, 2026
+
+- The public README status chart was updated to Nov 30, 2026. Live rows stay green at the top; In review and Pending stay yellow.
+- The LinkedIn Design Assistant job is Live: [job 4496031694](https://www.linkedin.com/jobs/view/4496031694/). It went active on Nov 28 at 3:36 PM. As of this morning it had 21 views and 5 applicants. The post is being updated to Brevard County only, with a must-have screening question. The free post pauses after 14 days or 10 applicants.
+- Behance approved the older Design Assistant post (job 373531) at 8:24 AM, and it is now Live: [listing](https://www.behance.net/joblist/fulltime/373531/Part-Time-Design-Assistant-(Design-Students-Welcome)-Kitchen-Bath-Interior-Design). The newer post (job 373535, the one with the updated phone number) was not approved at 8:24 AM because it did not meet Behance Job Guidelines. Only the approved listing is shown as Live.
+- Indian River State College (College Central) approved the employer account at 8:55 AM. The Design Assistant job itself has not been posted yet, so that row stays Pending.
+- Indeed told us at 10:20 AM that the subcontractor post (Subcontractor Electrical, Plumbing, Tile and More, Cocoa, FL) will not appear in search unless it is sponsored. We are not paying, so the README now marks that row as Not live.
+- The Indeed Design Assistant post still has no public URL and stays In review (flagged, not public).
+- Snagajob’s weekly report for Picture Perfect Stones (Nov 23 to Nov 29) showed 0 apply clicks and $0 spend. Both Snagajob listings stay Live.
+- No applications have come in from any site other than LinkedIn. No calls have come in on the business line since Nov 27.
+- Facebook is unchanged: 4 Design Assistant group posts are Live, and 6 are still In review (UCF, Brevard County Job Network, Full Sail, Brevard Job Search, Job offers in Palm Bay, and Jobs Orlando).
+- No new approval or rejection emails were found for Keiser, Valencia College, CareerSource / Employ Florida, Florida Tech (Career Forge), Jooble, Handshake, Google hiring posts, Patch, or EDC Career Launchpad. Those rows stay as they were.
+
+---
+
 ## Saturday, November 28, 2026
 
 - Nov 28, 2026: Design Assistant Facebook table updated with verified post URLs: 4 Live (exact /posts/ links) and 6 In review. Everything Brevard and Jobs in Florida were removed from that table. Subcontractor Facebook permalinks were confirmed and left as they are. Both Alignable posts stay Live.

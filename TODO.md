@@ -1,6 +1,6 @@
 # To do
 
-Open tasks as of November 28, 2026 (America/New_York). Checked items are already done.
+Open tasks as of November 30, 2026 (America/New_York). Checked items are already done.
 
 ## Share this project
 
@@ -12,16 +12,16 @@ Open tasks as of November 28, 2026 (America/New_York). Checked items are already
 
 - [ ] Wait for Google to review the Design Assistant "NOW HIRING" post
 - [ ] Watch the Indeed Design Assistant job (18857a44ab3b). Add the README link only once the public page is the live posting, not a Not Found page
-- [ ] When Behance job 373535 is approved, take the old post down, and save the new URL
+- [x] Behance job 373531 is live. The newer post (job 373535, the one with the updated phone) was not approved on Nov 30
 - [ ] After Valencia approves the employer account, update that post to the final wording, phone, and email
-- [ ] Send the CareerSource Brevard draft that is already in the en.tpy3@gmail.com Drafts folder (do not send any older draft)
-- [ ] Post a free LinkedIn job from John's personal account, and an organic LinkedIn page post
-- [ ] Check the 5 Facebook group posts that are waiting on admins
+- [x] CareerSource Brevard job-order email was sent Nov 28 from en.tpy3@gmail.com. Waiting for CareerSource to post it on Employ Florida
+- [x] Free LinkedIn Design Assistant job is live ([listing](https://www.linkedin.com/jobs/view/4496031694/)), and the organic LinkedIn feed post is live. The job post is being updated to Brevard County only
+- [ ] Check the 6 Facebook group posts that are waiting on admins (UCF, Brevard County Job Network, Full Sail, Brevard Job Search, Job offers in Palm Bay, Jobs Orlando)
 - [ ] Finish joining Brevard and Surrounding Counties, Jobs and Services, then post
-- [ ] Save Facebook post links for the Design Assistant groups
-- [ ] Post on Full Sail, Florida Tech, IRSC, Daytona State, and Keiser boards
+- [x] Saved Facebook post links for the 4 live Design Assistant groups. Add the 6 in-review links once those posts are approved
+- [ ] Finish school boards: IRSC account was approved Nov 30 but the job is not posted yet; Florida Tech (Career Forge) is still pending approval; Keiser account is still pending approval; Daytona State is still planned. The Full Sail Facebook post is still in review
 - [ ] Handshake for EFSC, UCF, and Seminole stays on hold until there is a work email to use
-- [x] Design Assistant post in r/brevardfl is live
+- [x] Design Assistant post in r/brevardfl was later removed by Reddit's filters, so it is not listed as live
 - [ ] Post on Instagram, Jooble, CareerSource job fairs, and Space Coast EDC Career Launchpad
 
 ## Subcontractor recruiting
@@ -29,9 +29,9 @@ Open tasks as of November 28, 2026 (America/New_York). Checked items are already
 - [x] Alignable Cocoa post is live
 - [x] LinkedIn post from John's profile is live
 - [ ] Wait for Google to review the subcontractor Google Business post (Call now button, 633 S Cocoa Blvd)
-- [ ] Finish the Snagajob listing once the card is on file (unsponsored only)
+- [x] Snagajob subcontractor listing is live (free, unsponsored): [listing](https://www.snagajob.com/jobs/1318906405). The Nov 23 to Nov 29 weekly report showed 0 apply clicks and $0 spend
 - [ ] Wait for Patch to finish reviewing the Cocoa Beach classifieds post (free Gigs & Services only)
-- [ ] Post on the planned free sites: Indeed (1099), Jooble, LinkedIn page, Instagram, CareerSource fairs, and Space Coast EDC Career Launchpad
+- [ ] Indeed subcontractor post was submitted, but Indeed will not show it in search without paid sponsorship. We are not paying, so it stays not live. Jooble, Instagram, CareerSource fairs, and Space Coast EDC Career Launchpad are still open. The LinkedIn subcontractor feed post is already live
 - [ ] Ask at local supply desks (Floor & Decor Melbourne, Ferguson Home Melbourne, Home Depot Merritt Island Pro desk)
 - [ ] Find and join more Brevard and Treasure Coast groups (this is queued). Hold off on more posting in the groups already done, since posting is paused.
 - [ ] Recover any remaining October 5, 2026 post links (70 were posted; 59 are saved) and any older June posts still in the activity log

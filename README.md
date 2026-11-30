@@ -14,7 +14,7 @@
 
 Picture Perfect Projects is a kitchen and bath company in Cocoa and Merritt Island, Florida. This page shows where we have posted two separate offers, and the status of each one.
 
-Updated Nov 28, 2026.
+Updated Nov 30, 2026.
 
 ---
 
@@ -29,6 +29,8 @@ Updated Nov 28, 2026.
 
 This list is the part time design job we are hiring for.
 
+As of Nov 30, 2026: 5 applicants on the LinkedIn job (21 views). No applications from other sites. No calls to the business line since Nov 27.
+
 </div>
 
 | Site | Status | Expected wait | Link |
@@ -36,16 +38,16 @@ This list is the part time design job we are hiring for.
 | PostJobFree | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) | Done | [Open](https://www.postjobfree.com/job/ej0mc3/part-time-kitchen-bath-merritt-island-fl) |
 | Alignable Cocoa | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) | Done | [Open](https://www.alignable.com/groups/cocoa-fl/18487714-1795879064) |
 | LinkedIn page / feed post (John's profile) | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) | Done | [Open](https://www.linkedin.com/posts/john-canada-596a1b281_now-hiring-part-time-design-assistant-20-share-7532476905111855104-zcgi/) |
+| LinkedIn job | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) 21 views, 5 applicants. Updating to Brevard County only | Done | [Open](https://www.linkedin.com/jobs/view/4496031694/) |
 | Snagajob | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) | Done | [Open](https://www.snagajob.com/jobs/1318900578) |
-| Indeed | 🟡 ![In review](https://img.shields.io/badge/-In%20review-yellow) Indeed reviewing | usually 24 to 48 hours | Link once live |
-| LinkedIn job | 🟡 ![In review](https://img.shields.io/badge/-In%20review-yellow) | up to 24 hours | Link once live |
-| Behance | 🟡 ![In review](https://img.shields.io/badge/-In%20review-yellow) | usually 1 to 3 days | Link once live |
+| Behance | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) | Done | [Open](https://www.behance.net/joblist/fulltime/373531/Part-Time-Design-Assistant-(Design-Students-Welcome)-Kitchen-Bath-Interior-Design) |
+| Indeed | 🟡 ![In review](https://img.shields.io/badge/-In%20review-yellow) Flagged, not public yet | waiting for a public page | Link once live |
 | Google hiring post | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Google review | usually 1 to 3 days | Link once live |
 | Valencia College | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Waiting on account approval | up to 2 business days | Link once live |
 | CareerSource Brevard | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Job order sent 11/28; CareerSource posting it on Employ Florida | usually 1 to 3 days | Link once live |
 | Jooble | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) site down, retrying | when the site is back | Link once live |
 | Florida Tech (Career Forge) | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Posted, Florida Tech approving | usually 1 to 3 days | Link once approved |
-| Indian River State College (College Central) | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Account approval | up to 2 business days | Link once live |
+| Indian River State College (College Central) | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Account approved Nov 30; job not posted yet | after the job is posted | Link once live |
 | Keiser University (College Central) | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Account approval | up to 2 business days | Link once live |
 | EDC Career Launchpad | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) access request with Space Coast EDC | usually 1 to 3 days | No link yet |
 
@@ -90,7 +92,7 @@ This list is for tradespeople who want to work with us.
 | Reddit r/brevardfl | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) | Done | [Open](https://www.reddit.com/r/brevardfl/comments/1y7pbdb/cocoa_kitchen_and_bath_shop_looking_for/) |
 | LinkedIn post (John's profile) | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) | Done | [Open](https://www.linkedin.com/posts/john-canada-596a1b281_brevard-spacecoast-subcontractors-share-7532475707633893377-wTPJ/) |
 | Snagajob | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) | Done | [Open](https://www.snagajob.com/jobs/1318906405) |
-| Indeed (contract, free) | 🟡 ![In review](https://img.shields.io/badge/-In%20review-yellow) Indeed reviewing | usually 24 to 48 hours | Link once live |
+| Indeed (contract, free) | Not live: Indeed requires paid sponsorship to show this post in search, and we are not paying | Will stay hidden unless we pay | No public listing |
 | Google Business | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Google review | usually 1 to 3 days | Link once live |
 | Patch Cocoa Beach classifieds | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Patch reviewing (free, Gigs & Services) | usually 1 to 3 days | Link once live |
 | Jooble | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) site down, retrying | when the site is back | Link once live |

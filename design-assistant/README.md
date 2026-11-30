@@ -17,9 +17,11 @@ This work is tracked in the Picture Perfect Job Offer Plan. It is separate from 
 
 The business is a veteran-owned and woman-owned small business in Cocoa / Merritt Island.
 
-## Status (November 28, 2026)
+## Status (November 30, 2026)
 
 Live rows are first, then In review and Pending. Colors match the public README: green for Live, yellow for In review and Pending, grey for Setting up.
+
+As of Nov 30, 2026: 5 applicants on the LinkedIn job (21 views). No applications from other sites. No calls to the business line since Nov 27.
 
 | Place | Status |
 | --- | --- |
@@ -27,15 +29,18 @@ Live rows are first, then In review and Pending. Colors match the public README:
 | Snagajob | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) [listing](https://www.snagajob.com/jobs/1318900578) |
 | Alignable Cocoa | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) |
 | LinkedIn feed post | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) |
+| LinkedIn job | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) [listing](https://www.linkedin.com/jobs/view/4496031694/) 21 views, 5 applicants. Updating to Brevard County only |
+| Behance | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) [listing](https://www.behance.net/joblist/fulltime/373531/Part-Time-Design-Assistant-(Design-Students-Welcome)-Kitchen-Bath-Interior-Design) The newer post was not approved |
 | Facebook groups | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) 4 live with post links, 🟡 ![In review](https://img.shields.io/badge/-In%20review-yellow) 6 |
-| Indeed | 🟡 ![In review](https://img.shields.io/badge/-In%20review-yellow) |
-| LinkedIn job | 🟡 ![In review](https://img.shields.io/badge/-In%20review-yellow) |
-| Behance | 🟡 ![In review](https://img.shields.io/badge/-In%20review-yellow) |
+| Indeed | 🟡 ![In review](https://img.shields.io/badge/-In%20review-yellow) Flagged, not public yet |
 | Google Business Profile | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Google review |
 | Valencia College | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Account approval |
 | CareerSource Brevard | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Job order sent 11/28 |
 | Jooble | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) site down, retrying |
-| Florida Tech, IRSC, Keiser, EDC Career Launchpad | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) |
+| Indian River State College | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Account approved Nov 30; job not posted yet |
+| Florida Tech (Career Forge) | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Posted, Florida Tech approving |
+| Keiser University | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Account approval |
+| EDC Career Launchpad | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) access request with Space Coast EDC |
 | Handshake | ⚪ ![Setting up](https://img.shields.io/badge/-Setting%20up-lightgrey) |
 | Instagram, Craigslist | Not in use (Instagram is off the list; Craigslist is paid) |
 
