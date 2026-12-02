@@ -4,6 +4,15 @@ A dated timeline of what has already been done. Newest entries are at the top. A
 
 ---
 
+## Wednesday, December 2, 2026
+
+- The public README now lists only fully approved, live hire posts. These Design Assistant rows were taken off because they were not fully approved or not live: Behance (both jobs closed Nov 30), Indeed, Google hiring post, Valencia College, CareerSource Brevard, Jooble, Florida Tech (Career Forge), Indian River State College, Keiser University, EDC Career Launchpad, and the six Facebook group posts still waiting on admin approval (UCF Jobs & Internships, Brevard County Job Network, Full Sail Jobs, Brevard Job Search, Job offers in Palm Bay, Jobs Orlando).
+- Keiser and Indian River State College approved the employer accounts only. The Design Assistant job was not posted on either school board, so those rows came off.
+- These Subcontractors rows were taken off the public list for the same reason: Indeed (requires paid sponsorship), Google Business, Patch Cocoa Beach classifieds, Jooble, and EDC Career Launchpad.
+- LinkedIn Design Assistant job status text no longer says it is still being updated. It is live and Brevard County only.
+
+---
+
 ## Tuesday, December 1, 2026
 
 - Keiser University (College Central) approved the Picture Perfect Stones employer account at 2:15 PM. Della Jordan at the Melbourne campus confirmed the account is approved and the Design Assistant opening can now be posted. The job itself has not been posted yet, so that row stays Pending.

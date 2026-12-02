@@ -12,10 +12,10 @@ Open tasks as of November 30, 2026 (America/New_York). Checked items are already
 
 - [ ] Wait for Google to review the Design Assistant "NOW HIRING" post
 - [ ] Watch the Indeed Design Assistant job (18857a44ab3b). Add the README link only once the public page is the live posting, not a Not Found page
-- [x] Behance job 373531 is live. The newer post (job 373535, the one with the updated phone) was not approved on Nov 30
+- [x] Behance jobs 373531 and 373535 were closed Nov 30 and taken off the public list Dec 2
 - [ ] After Valencia approves the employer account, update that post to the final wording, phone, and email
 - [x] CareerSource Brevard job-order email was sent Nov 28 from en.tpy3@gmail.com. Waiting for CareerSource to post it on Employ Florida
-- [x] Free LinkedIn Design Assistant job is live ([listing](https://www.linkedin.com/jobs/view/4496031694/)), and the organic LinkedIn feed post is live. The job post is being updated to Brevard County only
+- [x] Free LinkedIn Design Assistant job is live ([listing](https://www.linkedin.com/jobs/view/4496031694/)), and the organic LinkedIn feed post is live. Brevard County only, with the must-have screening question saved Nov 30
 - [ ] Check the 6 Facebook group posts that are waiting on admins (UCF, Brevard County Job Network, Full Sail, Brevard Job Search, Job offers in Palm Bay, Jobs Orlando)
 - [ ] Finish joining Brevard and Surrounding Counties, Jobs and Services, then post
 - [x] Saved Facebook post links for the 4 live Design Assistant groups. Add the 6 in-review links once those posts are approved

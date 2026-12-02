@@ -1,6 +1,6 @@
 # Design Assistant job boards
 
-A plain list of every place this plan has posted, started, or planned for the Design Assistant job, as of **November 30, 2026** (America/New_York). Dates are that same day unless noted.
+A plain list of every place this plan has posted, started, or planned for the Design Assistant job, as of **December 2, 2026** (America/New_York). The public README lists only fully approved live posts. Rows below that were never fully approved were taken off that list on Dec 2. Dates are that same day unless noted.
 
 If a link is missing, we did not have a public URL when this page was written.
 

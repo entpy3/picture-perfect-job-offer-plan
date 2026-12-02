@@ -14,7 +14,7 @@
 
 Picture Perfect Projects is a kitchen and bath company in Cocoa and Merritt Island, Florida. This page shows where we have posted two separate offers, and the status of each one.
 
-Updated Nov 30, 2026.
+Updated Dec 2, 2026. Only fully approved, live posts are listed.
 
 ---
 
@@ -38,23 +38,13 @@ As of Nov 30, 2026: 5 applicants on the LinkedIn job (21 views). No applications
 | PostJobFree | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) | Done | [Open](https://www.postjobfree.com/job/ej0mc3/part-time-kitchen-bath-merritt-island-fl) |
 | Alignable Cocoa | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) | Done | [Open](https://www.alignable.com/groups/cocoa-fl/18487714-1795879064) |
 | LinkedIn page / feed post (John's profile) | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) | Done | [Open](https://www.linkedin.com/posts/john-canada-596a1b281_now-hiring-part-time-design-assistant-20-share-7532476905111855104-zcgi/) |
-| LinkedIn job | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) 21 views, 5 applicants. Updating to Brevard County only | Done | [Open](https://www.linkedin.com/jobs/view/4496031694/) |
+| LinkedIn job | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) 21 views, 5 applicants as of Nov 30. Brevard County only | Done | [Open](https://www.linkedin.com/jobs/view/4496031694/) |
 | Snagajob | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) | Done | [Open](https://www.snagajob.com/jobs/1318900578) |
-| Behance | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) | Done | [Open](https://www.behance.net/joblist/fulltime/373531/Part-Time-Design-Assistant-(Design-Students-Welcome)-Kitchen-Bath-Interior-Design) |
-| Indeed | 🟡 ![In review](https://img.shields.io/badge/-In%20review-yellow) Flagged, not public yet | waiting for a public page | Link once live |
-| Google hiring post | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Google review | usually 1 to 3 days | Link once live |
-| Valencia College | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Waiting on account approval | up to 2 business days | Link once live |
-| CareerSource Brevard | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Job order sent 11/28; CareerSource posting it on Employ Florida | usually 1 to 3 days | Link once live |
-| Jooble | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) site down, retrying | when the site is back | Link once live |
-| Florida Tech (Career Forge) | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Posted, Florida Tech approving | usually 1 to 3 days | Link once approved |
-| Indian River State College (College Central) | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Account approved Nov 30; job not posted yet | after the job is posted | Link once live |
-| Keiser University (College Central) | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Account approved Dec 1; job not posted yet | after the job is posted | Link once live |
-| EDC Career Launchpad | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) access request with Space Coast EDC | usually 1 to 3 days | No link yet |
 
-<p align="center"><img src="https://img.shields.io/badge/%F0%9F%91%87%20CLICK%20BELOW%20TO%20SEE%2010%20FACEBOOK%20POSTS%20%F0%9F%91%87-brightgreen?style=for-the-badge&labelColor=brightgreen" height="48" alt="Click below to see Facebook posts"></p>
+<p align="center"><img src="https://img.shields.io/badge/%F0%9F%91%87%20CLICK%20BELOW%20TO%20SEE%204%20FACEBOOK%20POSTS%20%F0%9F%91%87-brightgreen?style=for-the-badge&labelColor=brightgreen" height="48" alt="Click below to see Facebook posts"></p>
 
 <details>
-<summary><b>👉 CLICK HERE: Facebook groups (10), posted as the Picture Perfect Projects Page</b></summary>
+<summary><b>👉 CLICK HERE: Facebook groups (4), posted as the Picture Perfect Projects Page</b></summary>
 
 | Site | Status | Expected wait | Link |
 | --- | --- | --- | --- |
@@ -62,12 +52,6 @@ As of Nov 30, 2026: 5 applicants on the LinkedIn job (21 views). No applications
 | Space Coast Job Classifieds | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) | Done | [Open](https://www.facebook.com/groups/1689647378007085/posts/4117226145249184/) |
 | Palm Bay & Melbourne Business Network | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) | Done | [Open](https://www.facebook.com/groups/1277108953505512/posts/1783535619529507/) |
 | Promote Your Small Business Brevard | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) | Done | [Open](https://www.facebook.com/groups/771148177428590/posts/1839761167233947/) |
-| UCF Jobs & Internships | 🟡 ![In review](https://img.shields.io/badge/-In%20review-yellow) | usually 1 to 3 days | Link once approved |
-| Brevard County Job Network | 🟡 ![In review](https://img.shields.io/badge/-In%20review-yellow) | usually 1 to 3 days | Link once approved |
-| Full Sail Jobs | 🟡 ![In review](https://img.shields.io/badge/-In%20review-yellow) | usually 1 to 3 days | Link once approved |
-| Brevard Job Search | 🟡 ![In review](https://img.shields.io/badge/-In%20review-yellow) | usually 1 to 3 days | Link once approved |
-| Job offers in Palm Bay | 🟡 ![In review](https://img.shields.io/badge/-In%20review-yellow) | usually 1 to 3 days | Link once approved |
-| Jobs Orlando | 🟡 ![In review](https://img.shields.io/badge/-In%20review-yellow) | usually 1 to 3 days | Link once approved |
 
 </details>
 
@@ -92,11 +76,6 @@ This list is for tradespeople who want to work with us.
 | Reddit r/brevardfl | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) | Done | [Open](https://www.reddit.com/r/brevardfl/comments/1y7pbdb/cocoa_kitchen_and_bath_shop_looking_for/) |
 | LinkedIn post (John's profile) | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) | Done | [Open](https://www.linkedin.com/posts/john-canada-596a1b281_brevard-spacecoast-subcontractors-share-7532475707633893377-wTPJ/) |
 | Snagajob | ✅ ![Live](https://img.shields.io/badge/-Live-brightgreen) | Done | [Open](https://www.snagajob.com/jobs/1318906405) |
-| Indeed (contract, free) | Not live: Indeed requires paid sponsorship to show this post in search, and we are not paying | Will stay hidden unless we pay | No public listing |
-| Google Business | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Google review | usually 1 to 3 days | Link once live |
-| Patch Cocoa Beach classifieds | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Patch reviewing (free, Gigs & Services) | usually 1 to 3 days | Link once live |
-| Jooble | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) site down, retrying | when the site is back | Link once live |
-| EDC Career Launchpad | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) access request with Space Coast EDC | usually 1 to 3 days | No link yet |
 
 <p align="center"><img src="https://img.shields.io/badge/%F0%9F%91%87%20CLICK%20BELOW%20TO%20SEE%2059%20FACEBOOK%20POSTS%20%F0%9F%91%87-brightgreen?style=for-the-badge&labelColor=brightgreen" height="48" alt="Click below to see Facebook posts"></p>
 
