@@ -4,6 +4,12 @@ A dated timeline of what has already been done. Newest entries are at the top. A
 
 ---
 
+## Tuesday, December 1, 2026
+
+- Keiser University (College Central) approved the Picture Perfect Stones employer account at 2:15 PM. Della Jordan at the Melbourne campus confirmed the account is approved and the Design Assistant opening can now be posted. The job itself has not been posted yet, so that row stays Pending.
+
+---
+
 ## Monday, November 30, 2026
 
 - The public README status chart was updated to Nov 30, 2026. Live rows stay green at the top; In review and Pending stay yellow.

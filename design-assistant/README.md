@@ -39,7 +39,7 @@ As of Nov 30, 2026: 5 applicants on the LinkedIn job (21 views). No applications
 | Jooble | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) site down, retrying |
 | Indian River State College | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Account approved Nov 30; job not posted yet |
 | Florida Tech (Career Forge) | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Posted, Florida Tech approving |
-| Keiser University | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Account approval |
+| Keiser University | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Account approved Dec 1; job not posted yet |
 | EDC Career Launchpad | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) access request with Space Coast EDC |
 | Handshake | ⚪ ![Setting up](https://img.shields.io/badge/-Setting%20up-lightgrey) |
 | Instagram, Craigslist | Not in use (Instagram is off the list; Craigslist is paid) |

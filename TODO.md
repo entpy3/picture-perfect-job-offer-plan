@@ -19,7 +19,7 @@ Open tasks as of November 30, 2026 (America/New_York). Checked items are already
 - [ ] Check the 6 Facebook group posts that are waiting on admins (UCF, Brevard County Job Network, Full Sail, Brevard Job Search, Job offers in Palm Bay, Jobs Orlando)
 - [ ] Finish joining Brevard and Surrounding Counties, Jobs and Services, then post
 - [x] Saved Facebook post links for the 4 live Design Assistant groups. Add the 6 in-review links once those posts are approved
-- [ ] Finish school boards: IRSC account was approved Nov 30 but the job is not posted yet; Florida Tech (Career Forge) is still pending approval; Keiser account is still pending approval; Daytona State is still planned. The Full Sail Facebook post is still in review
+- [ ] Finish school boards: IRSC account was approved Nov 30 but the job is not posted yet; Florida Tech (Career Forge) is still pending approval; Keiser account was approved Dec 1 but the job is not posted yet; Daytona State is still planned. The Full Sail Facebook post is still in review
 - [ ] Handshake for EFSC, UCF, and Seminole stays on hold until there is a work email to use
 - [x] Design Assistant post in r/brevardfl was later removed by Reddit's filters, so it is not listed as live
 - [ ] Post on Instagram, Jooble, CareerSource job fairs, and Space Coast EDC Career Launchpad

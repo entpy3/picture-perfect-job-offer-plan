@@ -48,7 +48,7 @@ As of Nov 30, 2026: 5 applicants on the LinkedIn job (21 views). No applications
 | Jooble | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) site down, retrying | when the site is back | Link once live |
 | Florida Tech (Career Forge) | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Posted, Florida Tech approving | usually 1 to 3 days | Link once approved |
 | Indian River State College (College Central) | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Account approved Nov 30; job not posted yet | after the job is posted | Link once live |
-| Keiser University (College Central) | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Account approval | up to 2 business days | Link once live |
+| Keiser University (College Central) | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) Account approved Dec 1; job not posted yet | after the job is posted | Link once live |
 | EDC Career Launchpad | 🟡 ![Pending](https://img.shields.io/badge/-Pending-yellow) access request with Space Coast EDC | usually 1 to 3 days | No link yet |
 
 <p align="center"><img src="https://img.shields.io/badge/%F0%9F%91%87%20CLICK%20BELOW%20TO%20SEE%2010%20FACEBOOK%20POSTS%20%F0%9F%91%87-brightgreen?style=for-the-badge&labelColor=brightgreen" height="48" alt="Click below to see Facebook posts"></p>

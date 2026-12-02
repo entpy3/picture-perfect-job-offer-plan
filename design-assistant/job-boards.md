@@ -22,7 +22,7 @@ If a link is missing, we did not have a public URL when this page was written.
 | Jooble | Link once live | Pending | Nov 28, 2026 | Site was down; retry later. No new status email as of Nov 30. |
 | Florida Tech (Career Forge) | Link once approved | Pending | Nov 28, 2026 | Posted; waiting on Florida Tech approval. No approval email as of Nov 30. |
 | Indian River State College (College Central) | Link once live | Pending | Account approved Nov 30, 2026, 8:55 AM | The employer account was approved. The Design Assistant job itself has not been posted yet. |
-| Keiser University (College Central) | Link once live | Pending | Nov 28, 2026 | Employer account is still waiting on approval. No approval email as of Nov 30. |
+| Keiser University (College Central) | Link once live | Pending | Account approved Dec 1, 2026, 2:15 PM | College Central and Keiser Melbourne (Della Jordan) approved the employer account. The Design Assistant job itself has not been posted yet. |
 | EDC Career Launchpad | No link yet | Pending | Nov 28, 2026 | Access request with Space Coast EDC. No new status email as of Nov 30. |
 | Handshake | — | Skipped for now | Nov 28, 2026 | Needs a work email, not Gmail. Without it, the post will not reach the Daytona State, Eastern Florida State, Seminole State, or UCF Handshake boards. |
 | Craigslist Space Coast | — | Not posted | Nov 28, 2026 | This would cost money. It was discussed, but nothing has been paid or posted. |
